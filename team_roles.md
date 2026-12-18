@@ -8,7 +8,6 @@
 | 2 | Data Validation | Sandhiya | Checking missing values, duplicates, data types and data quality. |
 | 3 | Market Data and Clean Tables | Talal | Collecting, cleaning and preparing market data tables. |
 | 4 | Dashboard | Ankita | Developing dashboards, visualisations and reports. |
-| 5 | Integration and Team Support | To be confirmed | Supporting coordination and integration across all work areas. |
 
 ## Coordination
 
