@@ -1,24 +1,25 @@
 # Decision log: HarvestIQ Release 1.0 (Kotgarh Hills Apple Growers Society)
-
+ 
 **Project:** HarvestIQ Phase 1: Data Foundation and Market Analytics (Team 20, LogicVeda Technologies)  
 **Client Contact:** Ms. Nisha Thakur, Manager, Kotgarh Hills Apple Growers Society  
 **Reference Documents:** BRD `LV/DEL/BRD/2026-158 v1.0`, Twelve-Monthly Files (Dec 2025 – Nov 2026), Weekly Patti Summary Format  
 **Questions Sent:** 15 Dec 2026 (by Ankita Debnath, on behalf of Team 20)  
 **Client Reply Received:** 15 Dec 2026 (from Ms. Nisha Thakur, covering Q1–Q23)  
-**Last Updated:** 16 Dec 2026  
-
+**Client Replies Received:** 21 Dec 2026, 12:42 (Ms. Thakur: change requests CR1 and gross price)  
+**Last Updated:** 21 Dec 2026 (after client replies)  
+ 
 ---
-
+ 
 ## Summary & Status Definitions
-
-* **Agreed:** Confirmed in writing by the client on 15 Dec 2026. Locked into pipeline rules.
+ 
+* **Agreed:** Confirmed in writing by the client on 15 Dec 2026 (D1-D13) or 21 Dec 2026 (D14-D19). Locked into pipeline rules.
 * **Assumption:** Client marked as *"not decided"* in the 15 Dec 2026 reply; Team 20 proceeds on this working assumption unless revised by the client before design sign-off (19 Dec 2026).
 * **Open:** Pending clarification from client or domain SMEs (Mr. Verma, Mr. Negi, Mr. Chauhan) with tracked due dates.
-
+ 
 ---
-
-## 1. Agreed by the Client (13 Decisions)
-
+ 
+## 1. Agreed by the Client (19 Decisions)
+ 
 | ID | Category | Question Ref | Decision | Effect on the Pipeline |
 |---|---|---|---|---|
 | **D1** | `[Monthly files]` | Q1 | A rate can be per quintal where `AMOUNT` agrees with that reading (approx. 144 rows, including 36 below Rs 5,000). | Rate basis inferred from `AMOUNT`; unit correction logged per row. |
@@ -34,11 +35,17 @@
 | **D11** | `[BRD]` | Q19 | CA store is treated as a separate market, compared against the Azadpur modal price in the sale month. Both Adani CA store and Bangalore buyer count under CA store. | Market dimension & benchmark comparison rule. |
 | **D12** | `[Report formats]` | Q21 | Weekly report expands beyond Azadpur, Parala, and Bhattakufar to include Chandigarh and CA store, split by variety and size. | Updated weekly patti report schema. |
 | **D13** | `[Report formats]` | Q22 | `Kg` is summed (total); all other price/realisation figures are kg-weighted averages; deductions are expressed in Rs/kg. | Core aggregation & measure definitions. |
-
+| **D14** | `[Report formats]` | Gross price request, 21 Dec | Net price per kg is the main comparison between markets (amount the grower receives). Gross price is also shown, clearly labelled, alongside it. Agreed by N. Thakur on 21 Dec 12:42, replying to the President's request. | Dashboard switch: gross, net or both. Labels must make the difference obvious to members, for example "Gross price per kg (before deductions)" and "Net price per kg (after commission, freight and labour)". |
+| **D15** | `[BRD]` | CR1, 21 Dec | The member page is included in the January release on the condition that the sale-to-member mapping is complete by **28 Dec 2026**. If not, the page moves to Release 2.0 and Ms. Thakur is told the same day. | Release decision point on 28 Dec. |
+| **D16** | `[BRD]` | CR1, 21 Dec | Access: each member gets a unique code and a private PIN, and sees member codes only, with no names, phone numbers or villages. | Access control; privacy tests; PIN issue method still to agree (O7). |
+| **D17** | `[BRD]` | CR1, 21 Dec | Society average = kg-weighted average net price per kg for the same variety, size and week. | Measure definition for the member page. |
+| **D18** | `[BRD]` | CR1, 21 Dec | R15 (share of each size by variety) moves to Release 2.0. Acceptable to the client. | Plan change. See A11 for the case where the member page moves. |
+| **D19** | `[BRD]` | CR1, 21 Dec | The sale-to-member mapping (TXN_NO to member code) will be built from the Collection and Purchase records (client instruction). **Not started: the week 2 step creates member codes only and does not link any sale to a member.** | New mapping task; inputs needed from the client in O7. |
+ 
 ---
-
-## 2. Working Assumptions (10 Items — Client: "Not Decided")
-
+ 
+## 2. Working Assumptions (12 Items — Client: "Not Decided" or Not Stated)
+ 
 | ID | Category | Question Ref | Working Assumption | Revisit Trigger / Milestone |
 |---|---|---|---|---|
 | **A1** | `[Monthly files]` | Q2 | Per-box rate ÷ 24 = rate per kg across kg, box, and crate rows. | Client confirmation before pipeline freeze. |
@@ -51,14 +58,21 @@
 | **A8** | `[BRD]` | Q18 | Missing daily public prices fall back to the previous trading day only when explicitly marked; frequency is logged. | Review in data quality report. |
 | **A9** | `[Report formats]` | Q20 | Weekly reporting buckets are defined using `TXN_DATE` (team choice). | Client confirmation. |
 | **A10** | `[BRD]` | Q23 | Dashboard performance target tested on a standard Android phone over a 4G connection (plus <5s first-screen load on laptop). | Dashboard QA & release testing. |
-
+| **A11** | `[BRD]` | CR1 reply, 21 Dec | R15 stays in Release 1.0 if the member page moves to Release 2.0 (the client did not say what happens to R15 in that case). | Confirm with the client with the O7 reply. |
+| **A12** | `[Monthly files]` | Week 2 review | The 5 receipt rows with no member code (4 Purchase, 1 Collection) carry the placeholder `F-UNK`. It is **not a member identity**: these rows are unresolved, cannot be linked to any member, are not counted in `dim_member` (90 member codes) and are listed in the data quality note. The 111 farmer rows are 108 member receipts plus 3 exact duplicates of receipts (2 Collection, 1 Purchase); duplicates are set aside before receipts. | Client confirmation; row ids listed in `logs/unit_log.md`. |
+ 
 ---
-
-## 3. Open Points Requiring Follow-Up (4 Items)
-
+ 
+## 3. Open Points Requiring Follow-Up (6 Items)
+ 
+O5 (gross price) and O6 (member page request) were closed on 21 Dec 2026 and are recorded as decisions D14 to D19.
+ 
 | ID | Category | Question Ref | Open Point Description | Action Owner | Due Date |
 |---|---|---|---|---|---|
 | **O1** | `[BRD]` | Q6 | Default freight rate for Chandigarh and CA store when blank (Q6 reply covered market comparison only). | N. Thakur (Client) | Next question list |
 | **O2** | `[BRD]` | Q17 | Official Agmarknet public market mapping for Chandigarh (client noted Mr. Pawan Negi will be consulted). | Client / P. Negi | **19 Dec 2026** (list in Friday note if open) |
-| **O3** | `[BRD]` | Q19 | Exact formula for CA store benchmark (*"Azadpur modal price in the sale month"* — e.g., monthly mean of daily modal prices). | N. Thakur (Client) | Before measures build |
+| **O3** | `[BRD]` | Q19 | Exact formula for CA store benchmark (*"Azadpur modal price in the sale month"*, e.g. monthly mean of daily modal prices). | N. Thakur (Client) | Before measures build |
 | **O4** | `[BRD]` | Q19 | BRD Open Point 4: Valuation rule for CA store sales, including handling of storage charges. | R. Chauhan (SME) | **22 Dec 2026** |
+| **O7** | `[BRD]` | CR1 (D19) | Inputs needed to build the TXN_NO to member code mapping from the Collection and Purchase records. The 108 receipts (90 member codes) total about 168,240 kg against about 2,108,160 kg in the loaded sales rows, and the two share no lot, truck or dispatch number, so the receipts alone can link only a small part of the sales. Needed: (1) any register showing which member's apples went into which dispatch or sale; (2) if none exists, the rule the society uses to allocate sales to members (for example first in first out by variety and grade, or share of kg delivered); (3) the member for each of the 5 receipt rows without a code; (4) how PINs are issued; (5) how to treat sales that cannot be linked. | N. Thakur (Client) | Reply requested by **24 Dec 2026** |
+| **O8** | `[BRD]` | CR1 (D15) | Checkpoint: is the mapping complete? If yes, the member page stays in the January release; if not, move it to Release 2.0 and tell Ms. Thakur the same day. | Team 20 | **28 Dec 2026** |
+ 
