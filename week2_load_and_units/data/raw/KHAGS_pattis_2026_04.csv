@@ -1,0 +1,13 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10030,28-Apr-26,Patti,C1,test entry,,,Gala,M,1,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%
+KH10028,26-04-2026,Patti,CA,Demo,,,Royal Delicious,Pitto,1,Kg,1438.69,115095,Parala,28-Apr-26,freight 120/box,2.5/kg,
+KH10029,26-04-2026,Patti,A1,Bangalore buyer (CA store),,,Royal Gala,M,20,Boxes,2628.2,52564,Bhattakufar,27/04/26,hail marks,2.5/kg,
+KH10028,26-04-2026,Patti,CA,Bhattakufar - Negi & Sons,,,Royal Delicious,Pitto,1920,Kg,1438.69,115095,Parala,28-Apr-26,freight 120/box,2.5/kg,
+KH10030,28-Apr-26,Patti,C1,Bangalore buyer (CA store),,,Gala,M,2400,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%
+KH10028,26-04-2026,Patti,CA,Bhattakufar - Negi & Sons,,,Royal Delicious,Pitto,1920,Kg,1438.69,115095,Parala,28-Apr-26,freight 120/box,2.5/kg,
+KH10031,17/04/26,Patti,A1,Bangalore buyer (CA store),,,Delicious,M,100,Boxes,122.98,295156,Delhi Azadpur,18-Apr-26,freight 120/box,,6%
+KH10028,26-04-2026,Patti,CA,Bhattakufar - Negi & Sons,,,Royal Delicious,Pitto,1920,Kg,1438.69,115095,Parala,28-Apr-26,freight 120/box,2.5/kg,
+KH10030,28-Apr-26,Patti,C1,Bangalore buyer (CA store),,,Gala,M,2400,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%
+KH10030,28-Apr-26,Patti,C1,Bangalore buyer (CA store),,,Gala,M,2400,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%
+KH10030,28-Apr-26,Patti,C1,Bangalore buyer (CA store),,,Gala,M,2400,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%
+KH10030,28-Apr-26,Patti,C1,Demo,,,Gala,M,1,Kg,129.38,310513,Parala,13-May-26,hail marks,,6%

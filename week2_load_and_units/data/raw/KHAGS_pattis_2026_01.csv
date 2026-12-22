@@ -1,0 +1,13 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10013,30/01/26,Patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Extra Small,180,Crates,1209.66,181449,Delhi Azadpur,08-02-2026,labour 25/box,,
+KH10012,02-01-2026,Agent patti,B1,Bhattakufar - Negi & Sons,,,Royal Gala,Small,2400,Kg,86.85,208434,CA store,04-01-2026,,,
+KH10018,2026-01-24,Agent patti,CA,Bangalore buyer (CA store),,,RD,Pitto,1200,Kg,1434.32,71716,Bhattakufar,14-02-2026,labour 25/box,,
+KH10016,23-Jan-26,Agent patti,CA,Bangalore buyer (CA store),,,Galla,Pittu,50,Boxes,57.61,69133,Delhi Azadpur,24-Jan-26,,,6
+KH10014,08-01-2026,Sale,A1,Parala mandi - Thakur Traders,,,Gala,S,50,Boxes,2048.59,102429,Azadpur,29/01/26,hail marks,110/box,6
+KH10015,2026-01-24,Sale,A1,Bangalore buyer (CA store),,,RD,EL,24,Crates,2202.73,44055,Parala,,,120,6%
+KH10012,02-01-2026,Agent patti,B1,Bhattakufar - Negi & Sons,,,Royal Gala,Small,2400,Kg,86.85,208434,CA store,04-01-2026,,,
+KH10016,23-Jan-26,Agent patti,CA,Bangalore buyer (CA store),,,Galla,Pittu,50,Boxes,57.61,69133,Delhi Azadpur,24-Jan-26,,,6
+KH10017,13-01-2026,Agent patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Golden,L,3600,Kg,11860,426916,Parala,25-Jan-26,labour 25/box,110/box,6%
+KH10016,23-Jan-26,Agent patti,CA,Bangalore buyer (CA store),,,Galla,Pittu,50,Boxes,57.61,69133,Delhi Azadpur,24-Jan-26,,,6
+KH10017,13-01-2026,Agent patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Golden,L,3600,Kg,11860,426916,Parala,25-Jan-26,labour 25/box,110/box,6%
+KH10017,13-01-2026,Agent patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Golden,L,3600,Kg,11860,426916,Parala,25-Jan-26,labour 25/box,110/box,6%

@@ -1,0 +1,414 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10832,29-08-2026,Patti,A1,Bhattakufar - Negi & Sons,,,Gala,Pittu,80,Boxes,916.03,73282,Chandigarh,05/09/26,,,
+KH10781,05-08-2026,Patti,,Bhattakufar - Negi & Sons,,,GS,M,1200,Kg,84.39,101266,Azadpur,2026-08-17,freight 120/box,110/box,
+KH10779,13/08/26,Sale,P1,Adani CA store,,,Golden,ES,20,Boxes,55.82,26793,CA store,28-08-2026,scab,2.5/kg,
+KH10789,14-08-2026,Patti,B1,Adani CA store,,,Galla,Medium,720,Kg,2030.6,60918,Chandigarh,21/08/26,freight 120/box,,5%
+KH10472,09-08-2026,Collection,F1083,Ramesh Negi,9209591272,Baghi,Granny,Extra Large,3600,Kg,68.29,245829,Society shed,16/08/26,,,
+KH10516,10-08-2026,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Granny,Large,480,Kg,1973.61,39472,Shimla (Bhattakufar),,,110/box,
+KH10609,31-08-2026,Patti,K1,Bhattakufar - Negi & Sons,,,Granny,Small,240,Kg,6020,14460,CA store,9-Sep-26,,,6%
+KH10592,2026-08-08,Sale,A1,Kapoor Fruit Company,,,RD,Extra Large,1200,Kg,65.1,78121,Delhi Azadpur,13-08-2026,scab,,
+KH10774,2026-08-09,Agent patti,,Kapoor Fruit Company,,,Red Gold,EL,50,Boxes,63.14,75766,Delhi Azadpur,11-08-2026,scab,,5%
+KH10628,21/08/26,Patti,CA,Kapoor Fruit Company,,,RD,XL,720,Kg,67.17,48359,Delhi Azadpur,05-09-2026,hail marks,,
+KH10527,2026-08-22,Patti,B1,Adani CA store,,,Granny,Medium,1920,Kg,77.44,148687,CA store,2026-09-06,,120,
+KH10651,2026-08-01,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Granny,XL,100,Boxes,72.18,173229,Delhi Azadpur,16-08-2026,commission 6%,110/box,
+KH10642,2026-08-11,Patti,C1,Parala mandi - Thakur Traders,,,RG,S,3600,Kg,51.69,186100,Chandigarh,2026-08-26,,2.5/kg,
+KH10636,21-Aug-26,Sale,CA,Kapoor Fruit Company,,,Gala,XL,3600,Kg,1717.77,257666,Chandigarh,2026-08-28,hail marks,110/box,6
+KH10741,05-08-2026,Sale,A1,Kapoor Fruit Company,,,Royal,L,20,Boxes,2091.5,41830,Bhattakufar,26/08/26,,110/box,
+KH10501,19-Aug-26,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,Large,150,Boxes,8210,295691,Azadpur,28-08-2026,,,
+KH10626,2026-08-07,Agent patti,CA,Kapoor Fruit Company,,,GS,Pitto,30,Boxes,37.77,27191,Bhattakufar,2026-08-14,scab,,6%
+KH10484,02-08-2026,Collection,F1023,Pawan Sharma,9978477949,Bharara,GS,Medium,480,Kg,75.17,36084,,14-08-2026,,,
+KH10482,2026-08-19,Collection,F1278,Anil Verma,,Kotgarh,Royal,XL,240,Kg,6890,16538,Society shed,,,,
+KH10561,2026-08-03,Patti,C1,Bhattakufar - Negi & Sons,,,Gala,Pitto,240,Kg,846.39,8464,Parala,18-08-2026,labour 25/box,110/box,5%
+KH10572,23-Aug-26,Agent patti,,Chandigarh agent,,,Royal,M,20,Boxes,82.52,39608,Bhattakufar,01-09-2026,labour 25/box,,
+KH10746,2026-08-28,Agent patti,P1,Adani CA store,,,Gala,ES,150,Boxes,57.73,207811,Delhi Azadpur,2026-08-31,hail marks,,5%
+KH10503,01-08-2026,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,Royal,Extra Large,150,Boxes,70.26,252943,CA store,2026-08-04,,,
+KH10489,2026-08-27,Purchase,F1044,Kamla Negi,9426886359,Baghi,RG,M,100,Boxes,1737.93,173793,,03-09-2026,scab,,
+KH10634,2026-08-09,Patti,P1,Adani CA store,,,GS,Large,10,Boxes,1894.86,18949,CA store,06/08/26,,110/box,6%
+KH10649,08-08-2026,Agent patti,K1,Bangalore buyer (CA store),,,GS,Extra Large,60,Crates,71.19,85430,Chandigarh,23-08-2026,,2.5/kg,6
+KH10633,16/08/26,Sale,P1,Bhattakufar - Negi & Sons,,,Royal,L,2400,Kg,78.55,188509,Azadpur,31-08-2026,,,5%
+KH10519,20-Aug-26,Sale,K1,Bhattakufar - Negi & Sons,,,Galla,Extra Small,20,Boxes,38.79,18621,Bhattakufar,27/08/26,scab,110/box,
+KH10635,28-08-2026,Sale,CA,Kapoor Fruit Company,,,Red Gold,S,480,Kg,57.99,27833,Parala,30-08-2026,labour 25/box,110/box,
+KH10853,27/08/26,Patti,P1,Kapoor Fruit Company,,,Delicious,Medium,480,Kg,79.59,34384,Shimla (Bhattakufar),5-Sep-26,,,
+KH10541,23-08-2026,Agent patti,A1,Adani CA store,,,Gala,L,24,Crates,74.22,35623,CA store,25-Aug-26,,120,5%
+KH10798,26-08-2026,Patti,P1,Parala mandi - Thakur Traders,,,RG,Pitto,720,Kg,40.07,28852,CA store,27-08-2026,scab,120,6%
+KH10504,14/08/26,Sale,,Azadpur - Kapoor Fruit Co (agent),,,RD,Large,20,Boxes,86.31,41431,Shimla (Bhattakufar),4-Sep-26,,,5%
+KH10725,17/08/26,Patti,P1,Chandigarh agent,,,GS,Small,1200,Kg,55.61,66737,Chandigarh,2026-08-29,commission 6%,120,5%
+KH10604,09-08-2026,Patti,,Bangalore buyer (CA store),,,Granny Smith,Medium,1200,Kg,82.03,98438,Bhattakufar,11-08-2026,,,5%
+KH10640,2026-08-30,Patti,P1,Bangalore buyer (CA store),,,Royal,Pittu,24,Crates,4170,19995,Azadpur,2026-08-30,scab,,
+KH10511,17-08-2026,Patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Gala,ES,120,Crates,61.52,147647,Parala,2026-08-29,,2.5/kg,
+KH10712,21-Aug-26,Agent patti,C1,Chandigarh agent,,,Granny Smith,Extra Small,1920,Kg,3860,74020,Bhattakufar,30-Aug-26,hail marks,110/box,6%
+KH10871,28-08-2026,Sale,P1,Adani CA store,,,Galla,M,150,Boxes,71.72,284013,Delhi Azadpur,30-Aug-26,commission 6%,2.5/kg,5%
+KH10538,1-Aug-26,Patti,B1,Chandigarh agent,,,Galla,M,720,Kg,1995.71,59871,Chandigarh,,,,5%
+KH10510,09-08-2026,Agent patti,CA,Bangalore buyer (CA store),,,RG,XL,50,Boxes,69.65,83577,Chandigarh,12/08/26,scab,120,
+KH10624,18-08-2026,Patti,B1,Kapoor Fruit Company,,,Granny,Pittu,3600,Kg,905.9,135885,Chandigarh,2026-09-02,freight 120/box,,5%
+KH10654,07-08-2026,Sale,B1,Bhattakufar - Negi & Sons,,,Royal Gala,Extra Large,50,Boxes,60.81,72975,CA store,2026-08-28,hail marks,110/box,5%
+KH10845,28-Aug-26,Patti,C1,Bhattakufar - Negi & Sons,,,RD,Pittu,80,Boxes,40.5,77767,Azadpur,29/08/26,hail marks,110/box,
+KH10733,18-08-2026,Sale,P1,Adani CA store,,,GS,Medium,240,Kg,82.27,19745,Azadpur,18/08/26,freight 120/box,,
+KH10606,04/08/26,Sale,A1,Bhattakufar - Negi & Sons,,,Granny Smith,L,20,Boxes,7720,37060,CA store,7-Aug-26,,,5%
+KH10735,15-08-2026,Sale,CA,Bhattakufar - Negi & Sons,,,Royal Delicious,Small,720,Kg,55.78,40162,Azadpur,20-08-2026,labour 25/box,110/box,6
+KH10825,10/08/26,Agent patti,K1,Bhattakufar - Negi & Sons,,,RD,Medium,1920,Kg,85.14,163463,CA store,2026-08-15,,,6%
+KH10711,2026-08-05,Agent patti,A1,Adani CA store,,,Gala,Medium,30,Boxes,72.8,52414,Shimla (Bhattakufar),2026-08-05,scab,2.5/kg,
+KH10863,07/08/26,Agent patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Pitto,150,Boxes,3890,125967,Delhi Azadpur,08/08/26,,,5%
+KH10713,10-08-2026,Sale,K1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Pittu,480,Kg,34.98,16789,CA store,11-08-2026,,,
+KH10793,05-08-2026,Agent patti,K1,Kapoor Fruit Company,,,Granny,Large,3600,Kg,80.21,288739,Azadpur,12-Aug-26,hail marks,,
+KH10703,24/08/26,Agent patti,C1,Azadpur - Kapoor Fruit Co (agent),,,RG,Pittu,96,Crates,41.4,79481,Parala,25-08-2026,labour 25/box,110/box,5%
+KH10710,27-08-2026,Patti,P1,Bhattakufar - Negi & Sons,,,GS,Large,480,Kg,1965.35,39307,Chandigarh,27-08-2026,labour 25/box,120,5%
+KH10720,06-08-2026,Patti,A1,Parala mandi - Thakur Traders,,,Red Gold,S,60,Crates,1319.33,65966,Delhi Azadpur,09-08-2026,labour 25/box,110/box,
+KH10577,14-08-2026,Patti,B1,Kapoor Fruit Company,,,Royal,Extra Large,3600,Kg,64.93,233752,Delhi Azadpur,04-09-2026,scab,,6
+KH10507,21-08-2026,Patti,A1,Bangalore buyer (CA store),,,Royal Gala,L,1920,Kg,85.92,164966,Chandigarh,2026-08-30,labour 25/box,,6%
+KH10722,10/08/26,Patti,A1,Chandigarh agent,,,Delicious,Large,2400,Kg,2030.53,203053,Azadpur,17/08/26,,110/box,6
+KH10702,2026-08-17,Patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Medium,80,Boxes,81.44,156369,Bhattakufar,17-Aug-26,labour 25/box,,
+KH10740,27-Aug-26,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,RG,Medium,240,Kg,7360,17675,Azadpur,11-09-2026,commission 6%,110/box,6%
+KH10491,2026-08-29,Collection,F1267,Pawan Rathore,9625165307,Kotgarh,Royal Gala,M,12,Crates,73.3,17591,Society shed,03-09-2026,commission 6%,,
+KH10520,13-08-2026,Sale,B1,Parala mandi - Thakur Traders,,,Red Gold,Medium,3600,Kg,8040,289355,Bhattakufar,,,,5%
+KH10597,24-08-2026,Agent patti,P1,Bhattakufar - Negi & Sons,,,Royal,Large,100,Boxes,83.07,199379,Shimla (Bhattakufar),2026-09-08,,2.5/kg,6
+KH10829,30/08/26,Patti,A1,Bangalore buyer (CA store),,,Golden,S,2400,Kg,58.71,140905,Azadpur,31/08/26,,120,5%
+KH10698,07-08-2026,Sale,B1,Chandigarh agent,,,Gala,M,120,Crates,74.54,178898,Parala,09-08-2026,,120,5%
+KH10500,01/08/26,Agent patti,A1,Parala mandi - Thakur Traders,,,Granny Smith,Small,1200,Kg,1316.25,65812,Bhattakufar,,,,
+KH10473,23-08-2026,Collection,F1413,Dinesh Thakur,9453468856,Kumarsain,RD,L,2400,Kg,87.93,211034,Society shed,13-09-2026,labour 25/box,,
+KH10672,23-08-2026,Sale,C1,Parala mandi - Thakur Traders,,,Galla,XL,1920,Kg,6940,133289,Delhi Azadpur,30/08/26,,120,5%
+KH10596,31/08/26,Patti,C1,Bangalore buyer (CA store),,,GS,Large,24,Crates,76.57,36751,Bhattakufar,2026-09-07,freight 120/box,,6%
+KH10579,22/08/26,Sale,,Chandigarh agent,,,Gala,Pittu,480,Kg,38.21,20176,CA store,25-Aug-26,,2.5/kg,5%
+KH10782,21-08-2026,Sale,,Chandigarh agent,,,GS,Extra Small,20,Boxes,37.24,17875,Azadpur,05-09-2026,,120,5%
+KH10860,03-08-2026,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Pittu,50,Boxes,36.13,43357,Chandigarh,,,120,6
+KH10872,2026-08-24,Patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,Extra Small,720,Kg,850.62,25519,Bhattakufar,05-09-2026,freight 120/box,110/box,6
+KH10817,03/08/26,Sale,K1,Azadpur - Kapoor Fruit Co (agent),,,Granny,ES,20,Boxes,52.55,25225,Chandigarh,12-08-2026,commission 6%,120,
+KH10560,14-08-2026,Patti,P1,Kapoor Fruit Company,,,Golden,EL,20,Boxes,1531.67,30633,Chandigarh,2026-08-29,commission 6%,120,5%
+KH10687,2026-08-01,Patti,B1,Parala mandi - Thakur Traders,,,Golden,EL,80,Boxes,1596.04,127683,CA store,,scab,,
+KH10679,2026-08-28,Sale,K1,Chandigarh agent,,,RG,Large,2400,Kg,1939.61,193961,Chandigarh,2026-09-12,commission 6%,110/box,6%
+KH10819,18-Aug-26,Agent patti,A1,Bhattakufar - Negi & Sons,,,Red Gold,Small,1920,Kg,54.51,104652,CA store,19-08-2026,,,6%
+KH10730,28-08-2026,Agent patti,K1,Adani CA store,,,Royal Gala,ES,240,Kg,61.56,14774,Azadpur,18-Sep-26,,,6%
+KH10747,2026-08-12,Patti,K1,Adani CA store,,,Royal,Medium,150,Boxes,8160,293659,Bhattakufar,12-Aug-26,scab,110/box,
+KH10645,17-08-2026,Patti,K1,Parala mandi - Thakur Traders,,,Red Gold,Extra Small,720,Kg,913.82,27415,CA store,07-09-2026,freight 120/box,,
+KH10799,2026-08-29,Patti,K1,Bhattakufar - Negi & Sons,,,GS,Medium,240,Kg,74.34,17842,Parala,05-09-2026,,,
+KH10603,02-08-2026,Patti,P1,Bhattakufar - Negi & Sons,,,Granny Smith,L,3600,Kg,1864.75,279712,Chandigarh,02-08-2026,,110/box,
+KH10493,26-08-2026,Purchase,,Pawan Mehta,9359682454,Kumarsain,Gala,L,720,Kg,76.16,54836,Society shed,2026-09-04,commission 6%,,
+KH10748,2026-08-06,Agent patti,C1,Bhattakufar - Negi & Sons,,,Royal,Small,480,Kg,52.06,24991,Delhi Azadpur,09-08-2026,labour 25/box,,
+KH10804,1-Aug-26,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,ES,150,Boxes,1227.3,184094,CA store,2026-08-10,labour 25/box,110/box,6%
+KH10533,13-08-2026,Sale,K1,Parala mandi - Thakur Traders,,,GS,Pitto,1200,Kg,36.17,43405,Azadpur,25-08-2026,hail marks,120,6%
+KH10509,17/08/26,Agent patti,B1,Bhattakufar - Negi & Sons,,,Red Gold,L,120,Crates,81.14,194730,Shimla (Bhattakufar),24-08-2026,,120,6
+KH10479,08-08-2026,Purchase,F1406,Surender Rathore,9685896051,Dalan,Delicious,Large,30,Boxes,89.18,64209,,2026-08-17,labour 25/box,,
+KH10646,30/08/26,Agent patti,A1,Adani CA store,,,Royal Gala,L,30,Boxes,73.68,53049,Azadpur,01-09-2026,labour 25/box,,
+KH10562,14/08/26,Sale,A1,Adani CA store,,,Royal Delicious,ES,240,Kg,58.71,14090,Parala,14-08-2026,,,6
+KH10637,2026-08-07,Sale,CA,Adani CA store,,,Galla,Extra Small,240,Kg,843.19,8432,Shimla (Bhattakufar),16-08-2026,,110/box,
+KH10575,2026-08-14,Patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Granny Smith,L,2400,Kg,81.74,196173,Azadpur,,hail marks,,
+KH10578,16-08-2026,Sale,A1,Chandigarh agent,,,Red Gold,XL,96,Crates,1743.42,139474,Chandigarh,28-08-2026,labour 25/box,120,5%
+KH10869,02-08-2026,Patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Pittu,1200,Kg,951.93,47597,Azadpur,11-Aug-26,commission 6%,2.5/kg,5%
+KH10611,14/08/26,Agent patti,C1,Adani CA store,,,Red Gold,L,720,Kg,2021.94,60658,Delhi Azadpur,16-Aug-26,freight 120/box,,
+KH10871,28-08-2026,Sale,P1,Adani CA store,,,Galla,M,150,Boxes,71.72,284013,Delhi Azadpur,30-Aug-26,commission 6%,2.5/kg,5%
+KH10873,12-08-2026,Sale,A1,Bangalore buyer (CA store),,,RG,EL,720,Kg,69.91,50337,Chandigarh,27-Aug-26,,2.5/kg,5%
+KH10663,18-08-2026,Agent patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Royal,ES,10,Boxes,60.52,14525,Delhi Azadpur,19-Aug-26,commission 6%,,
+KH10618,27-08-2026,Agent patti,CA,Bangalore buyer (CA store),,,GS,EL,20,Boxes,6440,30913,Delhi Azadpur,17/09/26,,2.5/kg,
+KH10709,05-08-2026,Agent patti,P1,Bhattakufar - Negi & Sons,,,Royal,Extra Large,80,Boxes,68.8,132091,CA store,17-08-2026,,2.5/kg,
+KH10794,30/08/26,Patti,C1,Chandigarh agent,,,Galla,M,480,Kg,1896.73,37935,Chandigarh,30-08-2026,hail marks,110/box,6
+KH10812,16/08/26,Sale,B1,Bhattakufar - Negi & Sons,,,Royal Delicious,S,80,Boxes,58.68,112661,Chandigarh,2026-08-21,labour 25/box,110/box,6
+KH10867,2026-08-22,Patti,K1,Parala mandi - Thakur Traders,,,GS,Pittu,1200,Kg,39.41,47286,Parala,03-09-2026,,2.5/kg,
+KH10690,01-08-2026,Patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Royal Delicious,L,30,Boxes,8110,58356,Bhattakufar,13-08-2026,labour 25/box,,5%
+KH10758,18/08/26,Patti,P1,Adani CA store,,,Granny Smith,L,80,Boxes,1902.43,152194,Delhi Azadpur,15-Aug-26,scab,2.5/kg,5%
+KH10707,21/08/26,Agent patti,B1,Chandigarh agent,,,Delicious,L,80,Boxes,89.06,170998,Chandigarh,11-Sep-26,,120,
+KH10480,2026-08-12,Collection,F1280,Pawan Thakur,,Thanedar,Granny,L,240,Kg,1796.05,17960,Society shed,27-Aug-26,,,
+KH10751,31-Aug-26,Patti,CA,Bhattakufar - Negi & Sons,,,Red Gold,ES,2400,Kg,51.77,124246,Parala,07-09-2026,labour 25/box,2.5/kg,5%
+KH10470,16/08/26,Purchase,,Jagdish Negi,9558206519,Khaneti,Gala,Large,3600,Kg,83.55,300771,,19-08-2026,labour 25/box,,
+KH10601,29/08/26,Agent patti,P1,Parala mandi - Thakur Traders,,,GS,XL,1200,Kg,6200,74386,Delhi Azadpur,2026-09-03,labour 25/box,,
+KH10598,25-08-2026,Sale,CA,Adani CA store,,,Granny,XL,3600,Kg,66.66,239981,Bhattakufar,03-09-2026,commission 6%,,
+KH10717,14-08-2026,Patti,A1,Bangalore buyer (CA store),,,Gala,Medium,96,Crates,81.84,157133,Shimla (Bhattakufar),26-08-2026,commission 6%,110/box,6%
+KH10494,31/08/26,Collection,F1200,Neelam Rathore,9659563614,Thanedar,Red Gold,Medium,480,Kg,1732.69,34654,Society shed,2026-09-12,labour 25/box,,
+KH10668,02-08-2026,Agent patti,A1,Bhattakufar - Negi & Sons,,,Gala,Pittu,240,Kg,37.57,9018,Chandigarh,14-08-2026,,110/box,
+KH10704,20/08/26,Agent patti,A1,Adani CA store,,,Granny Smith,Pitto,480,Kg,35.38,16983,Shimla (Bhattakufar),29-08-2026,,2.5/kg,5%
+KH10856,17-Aug-26,Patti,K1,Bhattakufar - Negi & Sons,,,Gala,Large,10,Boxes,86.03,20648,Shimla (Bhattakufar),2026-08-22,labour 25/box,120,
+KH10566,30-08-2026,Sale,P1,Kapoor Fruit Company,,,Granny,M,100,Boxes,1864.45,186445,Chandigarh,06-09-2026,,120,
+KH10564,25-08-2026,Agent patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Galla,Pitto,12,Crates,892.93,8929,Parala,28/08/26,scab,110/box,6
+KH10695,2026-08-21,Patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Pitto,50,Boxes,918.92,45946,Parala,30/08/26,labour 25/box,110/box,6%
+KH10655,2026-08-27,Patti,P1,Bhattakufar - Negi & Sons,,,Royal Delicious,L,1920,Kg,7440,142754,Shimla (Bhattakufar),2026-09-05,,,
+KH10813,22-08-2026,Agent patti,CA,Bangalore buyer (CA store),,,Granny Smith,Extra Small,10,Boxes,846.59,8466,CA store,2026-09-06,commission 6%,,6
+KH10553,01-08-2026,Sale,CA,Kapoor Fruit Company,,,GS,Extra Large,720,Kg,1581.46,47444,Bhattakufar,13/08/26,hail marks,,
+KH10802,26-Aug-26,Patti,C1,Chandigarh agent,,,Red Gold,Small,20,Boxes,5600,26902,Delhi Azadpur,31-Aug-26,freight 120/box,2.5/kg,
+KH10675,31/08/26,Sale,A1,Parala mandi - Thakur Traders,,,Galla,Small,50,Boxes,1367.7,683850,Delhi Azadpur,09-09-2026,,2.5/kg,6%
+KH10612,11/08/26,Sale,C1,Adani CA store,,,Granny,ES,80,Boxes,60.28,115730,CA store,14-08-2026,hail marks,2.5/kg,5%
+KH10676,30-08-2026,Patti,B1,Bangalore buyer (CA store),,,Royal Gala,XL,1200,Kg,1613.53,80676,Azadpur,06/09/26,,,6%
+KH10772,2026-08-16,Agent patti,P1,Azadpur - Kapoor Fruit Co (agent),,,RD,EL,3600,Kg,61.81,222530,CA store,23/08/26,,110/box,5%
+KH10810,26-08-2026,Agent patti,B1,Bhattakufar - Negi & Sons,,,Granny,Large,100,Boxes,83.71,200913,Chandigarh,2026-08-26,labour 25/box,110/box,6
+KH10627,14-Aug-26,Agent patti,P1,Chandigarh agent,,,Delicious,ES,720,Kg,1279.56,38387,Shimla (Bhattakufar),26-Aug-26,scab,,5%
+KH10780,2026-08-22,Sale,A1,Bhattakufar - Negi & Sons,,,Granny Smith,Large,30,Boxes,8580,61782,CA store,,,120,6
+KH10481,2026-08-16,Collection,F1257,Hira Chauhan,9160841902,Shathla,Galla,Extra Small,20,Boxes,41.35,19850,,28-Aug-26,commission 6%,,
+KH10599,31-Aug-26,Agent patti,CA,Chandigarh agent,,,GS,Extra Large,720,Kg,1701.36,51041,Bhattakufar,28/08/26,labour 25/box,120,6%
+KH10608,2026-08-15,Agent patti,C1,Azadpur - Kapoor Fruit Co (agent),,,RG,M,3600,Kg,77.94,280600,CA store,17-08-2026,,,
+KH10467,2-Aug-26,Purchase,F1284,Hira Stokes,9834040040,Thanedar,Royal Gala,Pittu,100,Boxes,34.93,83827,Society shed,2026-08-23,labour 25/box,,
+KH10512,01-08-2026,Patti,P1,Bangalore buyer (CA store),,,GS,Medium,10,Boxes,78.54,18848,Shimla (Bhattakufar),16-08-2026,,120,6%
+KH10590,2026-08-21,Agent patti,K1,Chandigarh agent,,,Royal Delicious,Small,10,Boxes,1242.99,12430,CA store,28-08-2026,labour 25/box,,
+KH10818,14-Aug-26,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,RG,Large,720,Kg,1822.13,54664,Bhattakufar,26/08/26,,110/box,
+KH10514,2026-08-15,Patti,K1,Chandigarh agent,,,Gala,M,480,Kg,1776.05,35521,Delhi Azadpur,27-Aug-26,,2.5/kg,
+KH10809,02/08/26,Agent patti,A1,Chandigarh agent,,,Royal Gala,L,1920,Kg,86.28,165655,Chandigarh,17/08/26,,,6
+KH10515,02-08-2026,Sale,P1,Kapoor Fruit Company,,,GS,L,2400,Kg,81.51,195619,Bhattakufar,02/08/26,,,6%
+KH10701,2026-08-06,Agent patti,CA,Bhattakufar - Negi & Sons,,,Golden,M,240,Kg,74.49,17877,Bhattakufar,27/08/26,,,5%
+KH10674,10-08-2026,Patti,B1,Adani CA store,,,Granny Smith,Extra Large,720,Kg,65.86,47419,Shimla (Bhattakufar),13-Aug-26,,,5%
+KH10537,05/08/26,Sale,A1,Chandigarh agent,,,Royal Delicious,Small,30,Boxes,60.09,43266,CA store,20/08/26,labour 25/box,120,5%
+KH10680,21-08-2026,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Galla,XL,240,Kg,1721.44,17214,Shimla (Bhattakufar),23-08-2026,hail marks,110/box,
+KH10784,11-Aug-26,Agent patti,B1,Parala mandi - Thakur Traders,,,Delicious,L,480,Kg,73.67,35362,Parala,18-Aug-26,,,
+KH10465,2026-08-26,Collection,F1198,Neelam Thakur,9530835709,Bharara,Royal Delicious,Medium,1200,Kg,82.22,98669,Society shed,2-Sep-26,labour 25/box,,
+KH10483,18-08-2026,Collection,F1356,Rakesh Negi,9518384719,Shathla,Gala,Pitto,100,Boxes,3740,89850,,20-Aug-26,,,
+KH10476,2026-08-10,Purchase,F1408,Rajesh Negi,9359394625,Dalan,Royal Gala,Extra Large,240,Kg,73.36,17607,,12-08-2026,commission 6%,,
+KH10555,27/08/26,Sale,A1,Chandigarh agent,,,Galla,S,80,Boxes,1451.26,116101,Shimla (Bhattakufar),2026-09-17,commission 6%,2.5/kg,6%
+KH10518,04/08/26,Agent patti,A1,Chandigarh agent,,,Royal Gala,Extra Small,120,Crates,35.6,85429,Chandigarh,05/08/26,,110/box,
+KH10762,2026-08-05,Agent patti,A1,Chandigarh agent,,,Gala,L,720,Kg,1898.04,56941,Chandigarh,05-08-2026,,,6
+KH10757,29/08/26,Patti,CA,Bangalore buyer (CA store),,,Golden,Medium,180,Crates,77.48,278923,Parala,2026-09-13,labour 25/box,110/box,5%
+KH10831,26-Aug-26,Sale,P1,Bhattakufar - Negi & Sons,,,Golden,Pittu,96,Crates,929.64,74371,CA store,04-09-2026,freight 120/box,,
+KH10517,2026-08-20,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Royal Gala,EL,150,Boxes,1609.03,241355,Azadpur,10-09-2026,hail marks,,5%
+KH10866,29-08-2026,Patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Gala,L,80,Boxes,82.48,158363,Delhi Azadpur,3-Sep-26,commission 6%,110/box,5%
+KH10765,11-08-2026,Sale,A1,Kapoor Fruit Company,,,Granny Smith,S,480,Kg,1433.13,28663,Bhattakufar,16/08/26,,2.5/kg,6
+KH10581,14-08-2026,Agent patti,A1,Parala mandi - Thakur Traders,,,Granny Smith,ES,480,Kg,52.46,25181,Bhattakufar,19-08-2026,scab,,5%
+KH10630,15-Aug-26,Patti,A1,Kapoor Fruit Company,,,Galla,Extra Large,1920,Kg,72.15,138529,Bhattakufar,15/08/26,,110/box,6
+KH10671,24-08-2026,Patti,K1,Adani CA store,,,GS,L,1920,Kg,89.07,17102,Delhi Azadpur,26-08-2026,scab,,6%
+KH10600,20-08-2026,Patti,P1,Bhattakufar - Negi & Sons,,,RG,EL,720,Kg,60.58,43615,Bhattakufar,,,120,5%
+KH10745,7-Aug-26,Agent patti,A1,Kapoor Fruit Company,,,GS,Medium,1200,Kg,75.91,91096,Parala,2026-08-22,hail marks,,
+KH10767,2026-08-23,Agent patti,CA,Parala mandi - Thakur Traders,,,Granny Smith,S,480,Kg,59.48,28553,Bhattakufar,,commission 6%,,5%
+KH10506,2026-08-23,Patti,CA,Parala mandi - Thakur Traders,,,Royal,EL,30,Boxes,67.48,48583,Shimla (Bhattakufar),28-08-2026,labour 25/box,120,6
+KH10773,09/08/26,Patti,A1,Adani CA store,,,Galla,Extra Small,3600,Kg,41.46,149246,Shimla (Bhattakufar),2026-08-24,,,6
+KH10801,01/08/26,Agent patti,B1,Chandigarh agent,,,Golden,Extra Large,720,Kg,70.87,51027,Azadpur,,,,6%
+KH10681,24-08-2026,Sale,C1,Adani CA store,,,GS,EL,150,Boxes,64.17,231005,Parala,27-Aug-26,,110/box,
+KH10731,25-Aug-26,Sale,B1,Azadpur - Kapoor Fruit Co (agent),,,Delicious,Pitto,20,Boxes,37.14,17826,Chandigarh,,,2.5/kg,
+KH10497,2026-08-21,Sale,K1,Adani CA store,,,RG,Pittu,100,Boxes,890.14,89014,Azadpur,23-08-2026,labour 25/box,2.5/kg,
+KH10585,16-08-2026,Agent patti,A1,Kapoor Fruit Company,,,RG,XL,720,Kg,1697.63,50929,CA store,2026-08-16,hail marks,120,6%
+KH10697,16-08-2026,Sale,C1,Chandigarh agent,,,RG,ES,30,Boxes,55.46,39932,CA store,21/08/26,labour 25/box,2.5/kg,5%
+KH10795,14-08-2026,Sale,A1,Chandigarh agent,,,GS,Medium,240,Kg,1811.71,18117,Bhattakufar,15-08-2026,hail marks,110/box,6
+KH10650,20-Aug-26,Patti,C1,Bhattakufar - Negi & Sons,,,Gala,XL,720,Kg,72.9,52486,Chandigarh,2026-08-21,,110/box,6
+KH10524,21-Aug-26,Agent patti,A1,Adani CA store,,,Granny Smith,M,100,Boxes,79.89,191745,Bhattakufar,2-Sep-26,freight 120/box,110/box,6
+KH10840,19/08/26,Agent patti,B1,Adani CA store,,,Royal Delicious,ES,20,Boxes,1310.48,26210,Bhattakufar,09-09-2026,labour 25/box,,
+KH10613,19-08-2026,Agent patti,C1,Bhattakufar - Negi & Sons,,,Red Gold,Extra Small,1920,Kg,4200,80699,CA store,21/08/26,freight 120/box,120,6%
+KH10805,05-08-2026,Patti,CA,Bhattakufar - Negi & Sons,,,Delicious,Extra Small,36,Crates,900.3,27009,CA store,2026-08-14,,2.5/kg,
+KH10617,31/08/26,Patti,A1,Bangalore buyer (CA store),,,Delicious,S,2400,Kg,59.52,142854,Chandigarh,12-09-2026,freight 120/box,,
+KH10582,26-Aug-26,Patti,K1,Kapoor Fruit Company,,,Golden,L,2400,Kg,1889.63,188963,Shimla (Bhattakufar),07/09/26,hail marks,120,
+KH10728,11-08-2026,Sale,A1,Bangalore buyer (CA store),,,GS,L,3600,Kg,79.66,286774,Parala,23-08-2026,labour 25/box,120,
+KH10724,14-Aug-26,Patti,C1,Kapoor Fruit Company,,,Gala,Medium,24,Crates,8190,39314,Azadpur,2026-08-23,hail marks,120,6
+KH10844,27/08/26,Agent patti,K1,Bhattakufar - Negi & Sons,,,Royal Gala,Extra Small,36,Crates,991.55,29746,CA store,,labour 25/box,120,5%
+KH10792,24/08/26,Sale,A1,Kapoor Fruit Company,,,Granny,Pitto,50,Boxes,41.19,49426,Bhattakufar,2-Sep-26,commission 6%,110/box,6%
+KH10807,27-Aug-26,Patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Pittu,150,Boxes,965.72,144858,Bhattakufar,2026-08-28,labour 25/box,,5%
+KH10669,24-Aug-26,Sale,A1,Kapoor Fruit Company,,,RD,L,240,Kg,87.18,20923,Chandigarh,24-08-2026,hail marks,,6
+KH10620,09-08-2026,Sale,A1,Bhattakufar - Negi & Sons,,,Granny,L,3600,Kg,88.67,319208,Bhattakufar,10-08-2026,commission 6%,120,6
+KH10754,2026-08-09,Sale,C1,Bangalore buyer (CA store),,,Royal Gala,L,1200,Kg,2115.35,105768,Bhattakufar,11/08/26,,2.5/kg,6%
+KH10545,14/08/26,Sale,CA,Adani CA store,,,Royal Gala,XL,2400,Kg,64.12,153895,Parala,21-08-2026,hail marks,,6
+KH10563,3-Aug-26,Sale,CA,Kapoor Fruit Company,,,Galla,L,50,Boxes,85.72,102858,Bhattakufar,,freight 120/box,120,6
+KH10583,28-Aug-26,Sale,B1,Bangalore buyer (CA store),,,Royal Delicious,Pittu,240,Kg,4020,9653,Shimla (Bhattakufar),28-08-2026,,110/box,5%
+KH10868,10-Aug-26,Agent patti,CA,Bangalore buyer (CA store),,,RG,Large,240,Kg,1822.99,18230,Azadpur,15-08-2026,freight 120/box,110/box,
+KH10715,2026-08-15,Agent patti,CA,Chandigarh agent,,,Royal,Extra Large,30,Boxes,70.99,51111,Parala,15-08-2026,commission 6%,110/box,
+KH10777,04-08-2026,Agent patti,A1,Bangalore buyer (CA store),,,Gala,ES,20,Boxes,50.79,24378,Bhattakufar,07-08-2026,labour 25/box,,5%
+KH10652,2026-08-26,Patti,K1,Kapoor Fruit Company,,,Galla,M,3600,Kg,2026.77,304016,Azadpur,10-Sep-26,labour 25/box,2.5/kg,6
+KH10657,06-08-2026,Sale,C1,Bhattakufar - Negi & Sons,,,Red Gold,Small,50,Boxes,1420.21,71011,Bhattakufar,2026-08-21,commission 6%,2.5/kg,
+KH10775,17-08-2026,Patti,P1,Bhattakufar - Negi & Sons,,,Royal Delicious,Large,30,Boxes,75.76,54546,CA store,,,110/box,5%
+KH10544,17-08-2026,Agent patti,B1,Parala mandi - Thakur Traders,,,Granny,EL,12,Crates,68.71,16490,Delhi Azadpur,20-08-2026,,110/box,6%
+KH10588,13-08-2026,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,Small,36,Crates,56.22,40482,Azadpur,22-Aug-26,labour 25/box,110/box,
+KH10788,2026-08-06,Agent patti,P1,Bhattakufar - Negi & Sons,,,Royal Gala,Extra Small,1200,Kg,987.72,49386,Chandigarh,09-08-2026,hail marks,,
+KH10605,23-08-2026,Agent patti,A1,Chandigarh agent,,,Red Gold,Small,3600,Kg,61.56,221615,Azadpur,26-Aug-26,,110/box,6
+KH10848,04-08-2026,Patti,,Bhattakufar - Negi & Sons,,,RG,ES,2400,Kg,57.06,136942,Chandigarh,2026-08-09,hail marks,,5%
+KH10610,2026-08-24,Agent patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Gala,EL,720,Kg,1696.4,50892,CA store,2026-08-29,labour 25/box,2.5/kg,6%
+KH10673,2026-08-03,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,GS,Large,240,Kg,7310,17556,Delhi Azadpur,3-Aug-26,,120,6%
+KH10743,06/08/26,Sale,A1,Kapoor Fruit Company,,,Galla,XL,50,Boxes,67.15,80579,Chandigarh,27-08-2026,labour 25/box,,6
+KH10830,18-08-2026,Sale,K1,Parala mandi - Thakur Traders,,,Red Gold,Extra Large,100,Boxes,68.27,163854,Parala,2026-08-23,scab,2.5/kg,
+KH10486,30-08-2026,Collection,F1144,Sunita Thakur,9212757923,Narkanda,Red Gold,L,36,Crates,2015.22,60457,Society shed,02-09-2026,hail marks,,
+KH10719,22-Aug-26,Agent patti,A1,Adani CA store,,,Granny Smith,L,120,Crates,74.33,178397,CA store,12-Sep-26,,,5%
+KH10625,2026-08-01,Patti,C1,Kapoor Fruit Company,,,Red Gold,M,2400,Kg,1945.14,194514,Azadpur,8-Aug-26,,,6%
+KH10536,2026-08-29,Sale,CA,Kapoor Fruit Company,,,Galla,M,150,Boxes,1942.15,291323,Parala,30/08/26,commission 6%,,5%
+KH10729,25-Aug-26,Agent patti,K1,Bangalore buyer (CA store),,,Golden,Extra Small,10,Boxes,929.37,9294,Shimla (Bhattakufar),26-08-2026,,120,
+KH10574,7-Aug-26,Agent patti,A1,Chandigarh agent,,,RD,Medium,80,Boxes,1936.74,154939,Azadpur,09/08/26,freight 120/box,,
+KH10532,10-08-2026,Patti,C1,Adani CA store,,,Granny Smith,M,1200,Kg,73.02,87626,Parala,31-08-2026,scab,,6
+KH10836,2026-08-12,Agent patti,A1,Parala mandi - Thakur Traders,,,Galla,Pittu,10,Boxes,41.55,8974,CA store,,freight 120/box,120,5%
+KH10685,2026-08-02,Patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Extra Small,24,Crates,37.46,17980,Bhattakufar,17-08-2026,commission 6%,,5%
+KH10619,2026-08-25,Agent patti,C1,Parala mandi - Thakur Traders,,,Galla,L,30,Boxes,88.29,63567,Delhi Azadpur,26-08-2026,scab,120,
+KH10763,17-Aug-26,Agent patti,CA,Bhattakufar - Negi & Sons,,,Golden,Large,150,Boxes,8740,314523,Delhi Azadpur,22-Aug-26,,,6%
+KH10623,2026-08-30,Sale,,Bhattakufar - Negi & Sons,,,Royal,L,100,Boxes,77.45,185887,Azadpur,2026-08-31,labour 25/box,110/box,5%
+KH10699,19-08-2026,Patti,P1,Bhattakufar - Negi & Sons,,,Granny,M,1920,Kg,73.07,140289,Delhi Azadpur,03/09/26,,120,5%
+KH10870,02/08/26,Patti,K1,Parala mandi - Thakur Traders,,,Royal Gala,M,720,Kg,81.73,58845,Shimla (Bhattakufar),05-08-2026,,120,6%
+KH10839,2026-08-21,Patti,B1,Adani CA store,,,GS,L,50,Boxes,1781.63,89081,Azadpur,,,,
+KH10854,10-08-2026,Patti,,Bhattakufar - Negi & Sons,,,Delicious,Large,36,Crates,84.32,60713,Parala,11-08-2026,commission 6%,120,
+KH10469,20/08/26,Purchase,F1082,Pawan Mehta,9359682454,Kumarsain,Royal,Extra Small,60,Crates,937.65,46882,Society shed,20-08-2026,,,
+KH10759,18-08-2026,Patti,C1,Chandigarh agent,,,GS,M,80,Boxes,1940.6,155248,Azadpur,2026-08-20,commission 6%,2.5/kg,
+KH10552,09/08/26,Agent patti,K1,Kapoor Fruit Company,,,Red Gold,ES,1920,Kg,1273.87,101909,Azadpur,11-08-2026,hail marks,110/box,5%
+KH10568,11/08/26,Patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Medium,1920,Kg,1692.89,135431,Shimla (Bhattakufar),,scab,120,
+KH10821,30/08/26,Patti,P1,Kapoor Fruit Company,,,Granny Smith,Small,50,Boxes,51.76,62118,Azadpur,14-Sep-26,hail marks,120,
+KH10820,2026-08-31,Patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Golden,Extra Small,10,Boxes,41.64,9993,Chandigarh,31-08-2026,,2.5/kg,6
+KH10614,10-08-2026,Sale,B1,Kapoor Fruit Company,,,Royal Delicious,M,20,Boxes,77.98,37431,Chandigarh,15-Aug-26,labour 25/box,120,
+KH10689,2026-08-27,Patti,A1,Kapoor Fruit Company,,,RG,Pittu,1920,Kg,35.8,68730,Azadpur,11/09/26,freight 120/box,110/box,5%
+KH10546,08/08/26,Agent patti,CA,Adani CA store,,,Delicious,ES,3600,Kg,6110,220136,Delhi Azadpur,,,,5%
+KH10576,2026-08-06,Agent patti,K1,Adani CA store,,,Granny Smith,S,2400,Kg,61.2,146882,Azadpur,06-08-2026,,120,6
+KH10834,31-Aug-26,Patti,,Chandigarh agent,,,RG,Pitto,3600,Kg,838.58,125787,Bhattakufar,03/09/26,,2.5/kg,
+KH10851,21-08-2026,Agent patti,B1,Parala mandi - Thakur Traders,,,Galla,M,2400,Kg,1693.19,152387,Bhattakufar,,,110/box,6
+KH10803,03-08-2026,Agent patti,B1,Parala mandi - Thakur Traders,,,Royal Gala,Large,50,Boxes,83.34,100010,Chandigarh,04/08/26,,2.5/kg,5%
+KH10706,23-08-2026,Sale,,Chandigarh agent,,,Golden,Extra Large,10,Boxes,1669.34,16693,CA store,13-09-2026,,120,5%
+KH10653,23-08-2026,Patti,P1,Bangalore buyer (CA store),,,Granny Smith,L,2400,Kg,74.9,179771,Azadpur,23/08/26,commission 6%,120,6
+KH10859,15-Aug-26,Sale,P1,Azadpur - Kapoor Fruit Co (agent),,,RD,Pitto,1920,Kg,36.21,69519,Parala,20-08-2026,freight 120/box,,
+KH10791,31-08-2026,Sale,P1,Chandigarh agent,,,Royal,S,2400,Kg,60.96,146310,Bhattakufar,,labour 25/box,120,5%
+KH10841,20-08-2026,Patti,P1,Kapoor Fruit Company,,,Golden,Medium,150,Boxes,1852.04,277806,Bhattakufar,21/08/26,,110/box,
+KH10659,2026-08-21,Patti,A1,Chandigarh agent,,,Golden,Pittu,1200,Kg,39.97,47964,Azadpur,28-Aug-26,,,
+KH10693,3-Aug-26,Agent patti,A1,Chandigarh agent,,,Granny,Small,80,Boxes,56.92,109293,Chandigarh,05-08-2026,commission 6%,110/box,6%
+KH10752,02-08-2026,Agent patti,A1,Adani CA store,,,Gala,Extra Small,50,Boxes,39.5,47399,CA store,1-Aug-26,scab,,6%
+KH10776,25-08-2026,Sale,CA,Adani CA store,,,Royal Gala,Medium,480,Kg,1963.11,39262,Parala,25-08-2026,,110/box,6%
+KH10694,28/08/26,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Galla,EL,1920,Kg,65.0,124807,Bhattakufar,18/09/26,scab,2.5/kg,6
+KH10787,26/08/26,Agent patti,K1,Chandigarh agent,,,Royal Gala,M,10,Boxes,80.22,19252,Delhi Azadpur,28/08/26,,,5%
+KH10684,30-Aug-26,Agent patti,K1,Bhattakufar - Negi & Sons,,,Granny Smith,Small,720,Kg,1436.18,43085,Delhi Azadpur,,hail marks,,6
+KH10755,15-08-2026,Sale,C1,Bhattakufar - Negi & Sons,,,Galla,ES,50,Boxes,1488.16,74408,Delhi Azadpur,18-Aug-26,hail marks,120,
+KH10786,2026-08-15,Agent patti,B1,Bhattakufar - Negi & Sons,,,Granny Smith,S,240,Kg,5470,13137,CA store,05-09-2026,,110/box,6
+KH10708,07-08-2026,Patti,K1,Parala mandi - Thakur Traders,,,GS,Large,100,Boxes,2079.22,207922,Chandigarh,2026-08-16,,,5%
+KH10573,2026-08-22,Agent patti,P1,Chandigarh agent,,,Granny,M,50,Boxes,1853.21,92661,CA store,03/09/26,,,
+KH10531,07/08/26,Sale,C1,Bangalore buyer (CA store),,,RG,M,10,Boxes,1751.14,17511,Chandigarh,09-08-2026,hail marks,,
+KH10660,1-Aug-26,Patti,B1,Chandigarh agent,,,Royal Delicious,Extra Small,120,Crates,36.05,86523,Parala,13-08-2026,scab,120,
+KH10567,28/08/26,Sale,A1,Bhattakufar - Negi & Sons,,,Gala,Extra Large,180,Crates,1453.9,218084,CA store,2026-09-18,scab,,5%
+KH10827,11-08-2026,Patti,A1,Chandigarh agent,,,Granny,Medium,12,Crates,74.3,17832,Delhi Azadpur,2026-08-13,,,5%
+KH10589,2026-08-29,Patti,B1,Parala mandi - Thakur Traders,,,RG,Medium,100,Boxes,1896.82,189682,Shimla (Bhattakufar),13-Sep-26,,110/box,
+KH10595,14/08/26,Agent patti,A1,Bhattakufar - Negi & Sons,,,RD,Extra Large,10,Boxes,69.23,16615,Parala,2026-08-21,scab,,6%
+KH10756,07-08-2026,Agent patti,P1,Adani CA store,,,Granny Smith,S,1200,Kg,58.64,70371,Parala,08-08-2026,hail marks,,6%
+KH10771,2026-08-25,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Galla,Extra Small,80,Boxes,985.41,78833,CA store,1-Sep-26,,,6%
+KH10815,19-Aug-26,Sale,K1,Parala mandi - Thakur Traders,,,GS,XL,1200,Kg,70.95,85142,CA store,,labour 25/box,110/box,6%
+KH10808,08-08-2026,Patti,P1,Chandigarh agent,,,Delicious,M,2400,Kg,70.78,169874,Azadpur,,scab,2.5/kg,
+KH10570,25-Aug-26,Patti,C1,Parala mandi - Thakur Traders,,,GS,Pitto,80,Boxes,944.85,75588,Bhattakufar,30-08-2026,scab,2.5/kg,
+KH10643,20/08/26,Agent patti,C1,Chandigarh agent,,,Royal Delicious,S,1920,Kg,56.76,108987,Bhattakufar,2026-09-04,labour 25/box,,6%
+KH10656,13-08-2026,Sale,C1,Adani CA store,,,Galla,Pittu,20,Boxes,41.62,19977,Parala,2026-08-20,hail marks,,6%
+KH10508,26-08-2026,Patti,K1,Kapoor Fruit Company,,,Granny,L,2400,Kg,1784.19,178419,Chandigarh,16/09/26,labour 25/box,,5%
+KH10670,31-Aug-26,Sale,P1,Adani CA store,,,Gala,Small,1200,Kg,1411.64,70582,Bhattakufar,12-Sep-26,scab,,6%
+KH10594,10-Aug-26,Agent patti,CA,Adani CA store,,,Royal Gala,EL,1920,Kg,69.22,132904,CA store,22-08-2026,hail marks,110/box,6%
+KH10526,22-Aug-26,Patti,K1,Bhattakufar - Negi & Sons,,,Galla,Small,720,Kg,51.34,36966,Parala,2026-08-24,,2.5/kg,5%
+KH10571,2026-08-10,Agent patti,C1,Parala mandi - Thakur Traders,,,Royal Gala,Medium,20,Boxes,79.61,38215,Chandigarh,2026-08-11,scab,,
+KH10838,31-08-2026,Patti,B1,Chandigarh agent,,,Royal Gala,Pittu,80,Boxes,39.15,75172,Bhattakufar,2026-09-05,freight 120/box,120,5%
+KH10618,27-08-2026,Agent patti,CA,Bangalore buyer (CA store),,,GS,EL,20,Boxes,6440,30913,Delhi Azadpur,17/09/26,,2.5/kg,
+KH10760,27/08/26,Sale,A1,Kapoor Fruit Company,,,Royal Gala,Large,480,Kg,83.34,40001,Bhattakufar,01/09/26,labour 25/box,,6
+KH10641,19-08-2026,Patti,A1,Adani CA store,,,Galla,Pitto,1200,Kg,910.42,45521,Azadpur,21-08-2026,hail marks,110/box,5%
+KH10847,2026-08-18,Patti,A1,Kapoor Fruit Company,,,Golden,Extra Large,80,Boxes,1456.84,116547,Delhi Azadpur,,,,6
+KH10593,29-Aug-26,Sale,CA,Adani CA store,,,Royal Delicious,XL,100,Boxes,65.56,157353,Parala,31-08-2026,scab,120,
+KH10850,12/08/26,Sale,B1,Bhattakufar - Negi & Sons,,,Royal Delicious,Pitto,50,Boxes,3560,42720,Chandigarh,24-Aug-26,freight 120/box,110/box,5%
+KH10861,28-Aug-26,Patti,CA,Parala mandi - Thakur Traders,,,Galla,M,3600,Kg,70.62,254244,Shimla (Bhattakufar),2026-09-18,labour 25/box,,
+KH10488,29-08-2026,Collection,,Vijay Negi,9765349087,Thanedar,Gala,XL,480,Kg,1644.62,32892,Society shed,07-09-2026,,,
+KH10778,6-Aug-26,Sale,C1,Kapoor Fruit Company,,,Royal,Pitto,3600,Kg,37.38,134557,Delhi Azadpur,09-08-2026,scab,,6%
+KH10465,2026-08-26,Collection,F1198,Neelam Thakur,9530835709,Bharara,Royal Delicious,Medium,1200,Kg,82.22,98669,Society shed,2-Sep-26,labour 25/box,,
+KH10721,26/08/26,Patti,A1,Parala mandi - Thakur Traders,,,Royal Gala,Pitto,1200,Kg,869.77,43488,CA store,10-09-2026,hail marks,,5%
+KH10542,04-08-2026,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,RD,Medium,1200,Kg,2024.5,101225,Bhattakufar,05-08-2026,,2.5/kg,
+KH10556,16-08-2026,Sale,K1,Azadpur - Kapoor Fruit Co (agent),,,Gala,ES,20,Boxes,1379.38,27588,Bhattakufar,17-Aug-26,freight 120/box,110/box,
+KH10487,24-08-2026,Purchase,F1206,Sanjeev Jhingta,9211265330,Khaneti,Galla,M,30,Boxes,70.84,51003,,2026-08-27,,,
+KH10732,12-08-2026,Agent patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Granny Smith,Small,720,Kg,52.78,38004,Parala,17-08-2026,hail marks,2.5/kg,
+KH10528,27-Aug-26,Patti,A1,Parala mandi - Thakur Traders,,,Red Gold,XL,50,Boxes,73.6,88314,Parala,30-08-2026,,2.5/kg,6
+KH10466,09-08-2026,Collection,F1191,Anil Stokes,9201021369,Shathla,Red Gold,XL,720,Kg,61.45,44244,,30-08-2026,hail marks,,
+KH10632,01-08-2026,Sale,B1,Chandigarh agent,,,RG,EL,1920,Kg,62.54,120076,Azadpur,2026-08-04,freight 120/box,120,6%
+KH10858,26-Aug-26,Patti,CA,Kapoor Fruit Company,,,Galla,Medium,1920,Kg,1676.46,134117,Bhattakufar,29-08-2026,,,
+KH10539,28-Aug-26,Patti,A1,Bangalore buyer (CA store),,,Galla,Pitto,1920,Kg,41.39,79468,Azadpur,04-09-2026,labour 25/box,,6
+KH10842,06-08-2026,Sale,B1,Adani CA store,,,Galla,L,150,Boxes,80.09,288316,Delhi Azadpur,27-08-2026,commission 6%,120,5%
+KH10662,10/08/26,Agent patti,C1,Bhattakufar - Negi & Sons,,,Delicious,L,3600,Kg,78.79,283627,Delhi Azadpur,10-08-2026,scab,,6
+KH10495,24-08-2026,Collection,F1121,Surender Kanwar,,Khaneti,Gala,Large,3600,Kg,78.49,282559,Society shed,21-08-2026,,,
+KH10770,23-08-2026,Patti,A1,Adani CA store,,,Granny,L,30,Boxes,77.29,55650,Parala,2026-09-04,,,6%
+KH10768,24-08-2026,Patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Medium,480,Kg,77.07,36992,Shimla (Bhattakufar),2-Sep-26,,,5%
+KH10667,11-08-2026,Patti,P1,Parala mandi - Thakur Traders,,,RD,Pitto,240,Kg,35.51,8522,Delhi Azadpur,16-08-2026,,2.5/kg,6
+KH10686,19-Aug-26,Patti,P1,Parala mandi - Thakur Traders,,,Royal Gala,Medium,30,Boxes,74.95,53963,CA store,19/08/26,,110/box,6%
+KH10607,26-Aug-26,Agent patti,P1,Kapoor Fruit Company,,,Granny Smith,Small,30,Boxes,5920,42615,Chandigarh,2026-08-29,,2.5/kg,6
+KH10530,26-Aug-26,Patti,A1,Bangalore buyer (CA store),,,Royal Delicious,Pitto,1920,Kg,41.14,78987,CA store,29-Aug-26,scab,,6%
+KH10665,09-08-2026,Agent patti,A1,Bhattakufar - Negi & Sons,,,Delicious,M,2400,Kg,84.54,202901,Chandigarh,11-08-2026,freight 120/box,,6
+KH10658,05/08/26,Patti,K1,Chandigarh agent,,,RG,Medium,480,Kg,1698.06,33961,Azadpur,2026-08-10,scab,120,6%
+KH10565,09-08-2026,Patti,B1,Adani CA store,,,RD,Small,1200,Kg,56.39,67669,Azadpur,11/08/26,,120,6%
+KH10496,12/08/26,Collection,F1065,Jagdish Jhingta,9984658403,Kumarsain,Royal Delicious,Small,1920,Kg,52.35,100512,,17/08/26,,,
+KH10764,07/08/26,Sale,K1,Bangalore buyer (CA store),,,Royal Gala,S,80,Boxes,56.75,108968,Chandigarh,08-08-2026,commission 6%,2.5/kg,5%
+KH10727,2026-08-31,Patti,A1,Adani CA store,,,RG,M,150,Boxes,1928.53,289280,Parala,02-09-2026,commission 6%,,5%
+KH10550,18-08-2026,Sale,A1,Azadpur - Kapoor Fruit Co (agent),,,Royal,ES,20,Boxes,57.77,27729,Bhattakufar,8-Sep-26,,110/box,5%
+KH10478,25/08/26,Collection,F1272,Rakesh Verma,9653565389,Kumarsain,Royal Gala,M,180,Crates,72.18,259842,Society shed,,scab,,
+KH10580,22-Aug-26,Agent patti,A1,Adani CA store,,,Royal Delicious,Pittu,80,Boxes,877.79,70223,Bhattakufar,2026-09-06,,,
+KH10683,2026-08-07,Patti,K1,Bangalore buyer (CA store),,,Golden,Pitto,30,Boxes,41.68,30010,Chandigarh,10-08-2026,hail marks,2.5/kg,
+KH10726,2026-08-24,Sale,A1,Bhattakufar - Negi & Sons,,,RD,Medium,180,Crates,1932.47,289871,Delhi Azadpur,29-08-2026,,120,
+KH10638,2026-08-14,Patti,C1,Bangalore buyer (CA store),,,Golden,Large,50,Boxes,2033.77,101688,Azadpur,17-08-2026,hail marks,110/box,6
+KH10852,18-08-2026,Patti,B1,Chandigarh agent,,,Granny,Medium,480,Kg,79.91,38354,Bhattakufar,,,110/box,6%
+KH10554,11/08/26,Sale,CA,Parala mandi - Thakur Traders,,,Granny,L,150,Boxes,1833.56,275034,Parala,20-08-2026,hail marks,,6
+KH10644,2-Aug-26,Sale,C1,Bangalore buyer (CA store),,,Golden,Pitto,720,Kg,41.93,30188,CA store,2026-08-02,,2.5/kg,
+KH10616,17-08-2026,Agent patti,,Bhattakufar - Negi & Sons,,,GS,XL,30,Boxes,62.17,44763,Parala,24/08/26,,110/box,
+KH10559,30-08-2026,Agent patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Granny Smith,Small,240,Kg,1441.12,14411,Azadpur,30-08-2026,labour 25/box,,6%
+KH10723,23-Aug-26,Agent patti,,Parala mandi - Thakur Traders,,,Gala,Extra Small,80,Boxes,853.95,68316,Chandigarh,2026-08-24,,120,5%
+KH10666,15/08/26,Agent patti,A1,Chandigarh agent,,,Gala,XL,10,Boxes,61.47,14752,CA store,,,,5%
+KH10622,13-08-2026,Sale,K1,Azadpur - Kapoor Fruit Co (agent),,,RD,Extra Small,24,Crates,1022.22,20444,CA store,18/08/26,labour 25/box,110/box,6%
+KH10816,17-08-2026,Patti,P1,TEST,,,Gala,XL,1,Kg,63.72,45879,CA store,17-08-2026,commission 6%,,
+KH10587,16-Aug-26,Patti,CA,Azadpur - Kapoor Fruit Co (agent),,,Gala,Medium,240,Kg,80.26,19261,CA store,31-Aug-26,labour 25/box,110/box,5%
+KH10631,20/08/26,Patti,,Kapoor Fruit Company,,,Royal Gala,XL,3600,Kg,1588.36,238253,Shimla (Bhattakufar),20/08/26,hail marks,,
+KH10718,5-Aug-26,Patti,K1,Bhattakufar - Negi & Sons,,,RG,M,1920,Kg,80.3,154180,Shimla (Bhattakufar),26-08-2026,,120,
+KH10705,2026-08-28,Patti,K1,Kapoor Fruit Company,,,GS,M,100,Boxes,2024.18,202418,Parala,2026-09-12,,110/box,5%
+KH10716,2026-08-22,Agent patti,C1,Parala mandi - Thakur Traders,,,Granny,L,60,Crates,82.83,99390,Bhattakufar,2026-08-27,scab,120,
+KH10513,13-Aug-26,Patti,B1,Azadpur - Kapoor Fruit Co (agent),,,RG,M,36,Crates,1745.48,52364,Azadpur,22/08/26,,,
+KH10615,01/08/26,Patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Royal Gala,Medium,20,Boxes,77.87,37379,Delhi Azadpur,16-08-2026,commission 6%,,
+KH10534,20/08/26,Agent patti,CA,Kapoor Fruit Company,,,Delicious,L,3600,Kg,75.1,270359,CA store,20/08/26,scab,2.5/kg,5%
+KH10739,2026-08-05,Agent patti,A1,Adani CA store,,,RD,Pittu,480,Kg,977.55,19551,Bhattakufar,5-Aug-26,hail marks,,
+KH10806,14-Aug-26,Patti,A1,Adani CA store,,,Gala,XL,10,Boxes,63.65,15276,Azadpur,23/08/26,,110/box,
+KH10602,10-08-2026,Agent patti,C1,Chandigarh agent,,,Royal,S,3600,Kg,1453.59,218038,Parala,11/08/26,labour 25/box,,6%
+KH10584,2026-08-08,Agent patti,B1,Bhattakufar - Negi & Sons,,,Granny Smith,S,100,Boxes,60.49,145186,Azadpur,15-08-2026,hail marks,,
+KH10543,2026-08-19,Agent patti,K1,Parala mandi - Thakur Traders,,,GS,Extra Small,24,Crates,865.77,17315,Shimla (Bhattakufar),03-09-2026,commission 6%,,6%
+KH10525,30-08-2026,Patti,CA,Bhattakufar - Negi & Sons,,,RG,Pittu,480,Kg,883.52,17670,Delhi Azadpur,11-Sep-26,,120,
+KH10523,20-08-2026,Sale,K1,Adani CA store,,,Golden,Extra Large,2400,Kg,65.8,157912,Parala,27-08-2026,,,5%
+KH10490,16/08/26,Collection,F1121,Surender Kanwar,9342850985,Khaneti,GS,Extra Large,3600,Kg,73.06,263028,Society shed,19-Aug-26,,,
+KH10688,2026-08-30,Sale,P1,Bhattakufar - Negi & Sons,,,Granny,Large,100,Boxes,1885.49,188549,Delhi Azadpur,11-Sep-26,,,6
+KH10648,14/08/26,Agent patti,K1,Bangalore buyer (CA store),,,RD,L,100,Boxes,73.91,177380,Parala,23-08-2026,commission 6%,2.5/kg,5%
+KH10485,31-08-2026,Purchase,F1001,Rakesh Mehta,9666800452,Khaneti,Gala,Pitto,480,Kg,989.24,19785,Society shed,,,,
+KH10682,24-08-2026,Sale,A1,Bhattakufar - Negi & Sons,,,GS,Pittu,1920,Kg,4170,79996,Bhattakufar,05-09-2026,,,5%
+KH10714,2026-08-12,Sale,B1,Bhattakufar - Negi & Sons,,,Royal Delicious,Large,12,Crates,2123.2,21232,Azadpur,24-08-2026,,110/box,6
+KH10551,26/08/26,Patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Royal,Large,720,Kg,77.78,56000,Azadpur,2026-08-29,freight 120/box,110/box,
+KH10557,19-08-2026,Patti,P1,Chandigarh agent,,,Royal Delicious,EL,10,Boxes,1549.28,15493,Chandigarh,28/08/26,labour 25/box,,6
+KH10498,20-08-2026,Agent patti,CA,Bhattakufar - Negi & Sons,,,RD,Pitto,720,Kg,973.66,29210,CA store,2026-08-27,commission 6%,110/box,6
+KH10661,2026-08-15,Agent patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Galla,M,1200,Kg,72.24,86691,CA store,30-Aug-26,labour 25/box,2.5/kg,6
+KH10864,06-08-2026,Patti,P1,Parala mandi - Thakur Traders,,,RG,XL,20,Boxes,63.01,30246,Parala,,scab,,6%
+KH10471,31-08-2026,Purchase,F1175,Jagdish Verma,9896893764,Baghi,Delicious,S,50,Boxes,52.26,62706,,09-09-2026,freight 120/box,,
+KH10750,21-08-2026,Patti,CA,Bhattakufar - Negi & Sons,,,Royal,Medium,24,Crates,81.02,38891,CA store,22-08-2026,freight 120/box,,5%
+KH10828,21-08-2026,Agent patti,A1,Azadpur - Kapoor Fruit Co (agent),,,Golden,S,20,Boxes,57.62,27657,Shimla (Bhattakufar),24-Aug-26,labour 25/box,,6%
+KH10691,16-08-2026,Patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Extra Small,150,Boxes,992.71,148906,Azadpur,16/08/26,,,6
+KH10621,4-Aug-26,Sale,A1,Parala mandi - Thakur Traders,,,Golden,L,240,Kg,74.93,17984,Chandigarh,04-08-2026,labour 25/box,,5%
+KH10678,13/08/26,Sale,P1,Parala mandi - Thakur Traders,,,Red Gold,Medium,180,Crates,8030,288958,CA store,03-09-2026,labour 25/box,2.5/kg,
+KH10811,21-08-2026,Sale,P1,Parala mandi - Thakur Traders,,,Galla,Pittu,720,Kg,38.98,28062,Parala,24/08/26,,,6
+KH10549,05-08-2026,Patti,K1,Kapoor Fruit Company,,,GS,Large,36,Crates,87.35,62890,Shimla (Bhattakufar),10/08/26,,2.5/kg,6
+KH10796,27-08-2026,Agent patti,P1,Bangalore buyer (CA store),,,Granny,Pitto,480,Kg,37.57,18033,Azadpur,2026-08-27,scab,,6
+KH10468,01-08-2026,Collection,F1152,Sunita Mehta,9692595996,Batari,Granny,Pittu,720,Kg,40.15,28908,Society shed,01-08-2026,scab,,
+KH10474,12-08-2026,Collection,F1189,Jagdish Chauhan,9402423429,Shathla,GS,Medium,1200,Kg,72.64,87172,,27-Aug-26,freight 120/box,,
+KH10591,2026-08-09,Sale,CA,Kapoor Fruit Company,,,Delicious,Large,30,Boxes,74.76,53827,Shimla (Bhattakufar),,,110/box,
+KH10677,25-Aug-26,Patti,B1,Chandigarh agent,,,Granny,Large,100,Boxes,86.12,206692,Parala,06-09-2026,,120,5%
+KH10855,18-Aug-26,Patti,P1,Bangalore buyer (CA store),,,Gala,Medium,2400,Kg,7400,177520,Delhi Azadpur,27-08-2026,freight 120/box,2.5/kg,
+KH10744,21-Aug-26,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Gala,ES,240,Kg,51.36,12325,Azadpur,,commission 6%,,
+KH10629,11-08-2026,Patti,B1,Chandigarh agent,,,GS,XL,720,Kg,1602.62,48079,Chandigarh,23/08/26,freight 120/box,,6%
+KH10814,25-Aug-26,Patti,K1,Parala mandi - Thakur Traders,,,RG,M,480,Kg,85.27,40932,Delhi Azadpur,25/08/26,commission 6%,,
+KH10569,16-08-2026,Agent patti,A1,Parala mandi - Thakur Traders,,,Golden,Pittu,3600,Kg,968.4,145260,Delhi Azadpur,18-08-2026,,,
+KH10692,28-Aug-26,Sale,C1,Adani CA store,,,RD,ES,96,Crates,1218.65,97492,Parala,2026-08-30,labour 25/box,,6%
+KH10738,20/08/26,Sale,CA,Azadpur - Kapoor Fruit Co (agent),,,Gala,M,3600,Kg,1923.32,288498,Parala,25/08/26,freight 120/box,,
+KH10823,27-08-2026,Agent patti,K1,Bangalore buyer (CA store),,,Delicious,M,480,Kg,70.58,33876,Parala,30/08/26,,,
+KH10785,30-08-2026,Patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Golden,Extra Large,1200,Kg,1508.29,75415,Parala,11-09-2026,commission 6%,,5%
+KH10769,05-08-2026,Sale,A1,Parala mandi - Thakur Traders,,,RG,Pitto,3600,Kg,39.68,142838,Chandigarh,20-Aug-26,freight 120/box,120,
+KH10521,17/08/26,Patti,A1,Bhattakufar - Negi & Sons,,,Granny,L,720,Kg,76.14,54822,Azadpur,29-08-2026,freight 120/box,,
+KH10505,18-Aug-26,Sale,,Adani CA store,,,Granny Smith,L,3600,Kg,73.25,263696,Chandigarh,19-08-2026,,2.5/kg,
+KH10837,20/08/26,Agent patti,C1,Chandigarh agent,,,Gala,Pittu,1920,Kg,896.54,71723,CA store,10-09-2026,scab,,5%
+KH10558,2-Aug-26,Patti,C1,Adani CA store,,,Royal Delicious,XL,150,Boxes,64.59,232522,Delhi Azadpur,14-08-2026,freight 120/box,110/box,
+KH10849,7-Aug-26,Sale,K1,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,Small,1920,Kg,5220,100216,Azadpur,09-08-2026,scab,,
+KH10749,08-08-2026,Agent patti,A1,Parala mandi - Thakur Traders,,,Red Gold,Medium,720,Kg,2004.79,60144,Delhi Azadpur,20/08/26,hail marks,,
+KH10824,19-08-2026,Sale,B1,Adani CA store,,,Royal Gala,ES,1920,Kg,57.79,110947,Shimla (Bhattakufar),31-08-2026,hail marks,2.5/kg,5%
+KH10865,2026-08-19,Patti,A1,Chandigarh agent,,,RG,EL,1200,Kg,1612.38,80619,Chandigarh,26-08-2026,hail marks,,6
+KH10696,10-Aug-26,Agent patti,B1,Azadpur - Kapoor Fruit Co (agent),,,Royal,XL,80,Boxes,66.69,128036,Delhi Azadpur,22-08-2026,,120,
+KH10862,18-Aug-26,Sale,CA,Bangalore buyer (CA store),,,Gala,Pittu,24,Crates,4050,19462,Azadpur,27-Aug-26,,,6
+KH10700,7-Aug-26,Sale,CA,Parala mandi - Thakur Traders,,,Delicious,Medium,240,Kg,1919.79,19198,Azadpur,14-Aug-26,commission 6%,110/box,
+KH10816,17-08-2026,Patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Gala,XL,720,Kg,63.72,45879,CA store,17-08-2026,commission 6%,,
+KH10492,20-Aug-26,Purchase,F1410,Pawan Kanwar,,Narkanda,Royal Gala,Medium,720,Kg,72.83,52441,,10-Sep-26,hail marks,,
+KH10843,05-08-2026,Agent patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Granny Smith,Pitto,96,Crates,1020.7,81656,CA store,17-Aug-26,freight 120/box,,
+KH10857,09-08-2026,Patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Golden,Small,100,Boxes,55.14,132329,CA store,2026-08-16,commission 6%,,5%
+KH10535,14-Aug-26,Patti,B1,Adani CA store,,,GS,L,50,Boxes,80.5,96603,Chandigarh,19/08/26,labour 25/box,,
+KH10499,22-08-2026,Agent patti,CA,Chandigarh agent,,,RG,ES,100,Boxes,59.47,142718,Shimla (Bhattakufar),29/08/26,labour 25/box,120,
+KH10529,09-08-2026,Sale,P1,Parala mandi - Thakur Traders,,,Royal Delicious,Small,150,Boxes,56.48,203335,Parala,2026-08-21,,120,
+KH10547,21-Aug-26,Agent patti,K1,Adani CA store,,,Red Gold,L,480,Kg,85.57,41076,Shimla (Bhattakufar),,hail marks,2.5/kg,6%
+KH10800,18-08-2026,Agent patti,B1,Chandigarh agent,,,Royal,Medium,480,Kg,80.78,38774,Parala,2026-08-30,,,6
+KH10540,27-08-2026,Sale,K1,Chandigarh agent,,,Royal,S,240,Kg,1425.02,14250,Parala,17/09/26,,,6
+KH10783,2026-08-15,Agent patti,A1,Adani CA store,,,RG,Pitto,20,Boxes,39.34,18884,Shimla (Bhattakufar),05/09/26,commission 6%,2.5/kg,6
+KH10826,01/08/26,Agent patti,C1,Chandigarh agent,,,Golden,Pitto,30,Boxes,38.46,27690,Bhattakufar,2026-08-04,,,5%
+KH10790,08-08-2026,Agent patti,K1,Chandigarh agent,,,Granny,L,3600,Kg,1774.02,266102,Azadpur,11-Aug-26,,110/box,
+KH10477,2026-08-22,Collection,F1298,Pawan Kanwar,9933132015,Thanedar,Golden,S,3600,Kg,56.26,202548,Society shed,25-08-2026,,,
+KH10822,2026-08-22,Agent patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Galla,L,100,Boxes,81.73,196161,Bhattakufar,12/09/26,,,5%
+KH10753,30-Aug-26,Sale,,Bhattakufar - Negi & Sons,,,Royal,Pitto,3600,Kg,35.91,129277,Parala,8-Sep-26,,2.5/kg,6
+KH10548,17-Aug-26,Agent patti,K1,Kapoor Fruit Company,,,Red Gold,M,1920,Kg,72.03,138300,Bhattakufar,2026-08-26,freight 120/box,,
+KH10664,2026-08-01,Agent patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Granny,Large,480,Kg,84.53,40575,Bhattakufar,2026-08-08,,120,5%
+KH10736,2026-08-02,Sale,P1,Bhattakufar - Negi & Sons,,,Royal Gala,Medium,36,Crates,1707.18,51215,Azadpur,,labour 25/box,120,5%
+KH10647,24-08-2026,Agent patti,A1,Bhattakufar - Negi & Sons,,,Galla,XL,1920,Kg,66.59,127845,CA store,29-08-2026,,110/box,
+KH10846,25/08/26,Patti,K1,Kapoor Fruit Company,,,Gala,Medium,12,Crates,80.43,19303,Shimla (Bhattakufar),03-09-2026,freight 120/box,2.5/kg,6%
+KH10639,19-08-2026,Agent patti,C1,Kapoor Fruit Company,,,Golden,Pitto,2400,Kg,40.33,96796,Parala,28-08-2026,scab,110/box,5%
+KH10734,13-Aug-26,Agent patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,EL,60,Crates,1657.91,82895,Delhi Azadpur,16-08-2026,,110/box,
+KH10475,13-Aug-26,Collection,F1188,Jagdish Negi,9968267601,Shathla,Gala,Large,3600,Kg,77.48,278911,,15-08-2026,,,
+KH10522,2026-08-04,Sale,A1,Adani CA store,,,Galla,L,720,Kg,85.21,61354,Parala,19/08/26,labour 25/box,110/box,
+KH10586,3-Aug-26,Agent patti,P1,Azadpur - Kapoor Fruit Co (agent),,,Gala,M,1920,Kg,1801.3,144104,Chandigarh,24/08/26,hail marks,110/box,6%
+KH10737,7-Aug-26,Sale,B1,Chandigarh agent,,,Delicious,Pittu,480,Kg,984.4,19688,Chandigarh,,,110/box,6
+KH10835,26/08/26,Sale,P1,Parala mandi - Thakur Traders,,,Red Gold,M,80,Boxes,84.8,162817,CA store,16-Sep-26,hail marks,120,6%
+KH10502,08-08-2026,Sale,A1,Chandigarh agent,,,Golden,Small,150,Boxes,54.22,195200,Delhi Azadpur,08-08-2026,,2.5/kg,6%
+KH10761,2026-08-09,Agent patti,P1,Chandigarh agent,,,Royal Gala,Large,100,Boxes,2002.98,200298,Bhattakufar,10-08-2026,,,6
+KH10766,01/08/26,Patti,CA,Adani CA store,,,Galla,L,30,Boxes,73.57,52967,Shimla (Bhattakufar),10/08/26,commission 6%,,
+KH10833,05-08-2026,Sale,B1,Parala mandi - Thakur Traders,,,Royal Delicious,Medium,50,Boxes,1710.67,85534,Chandigarh,2026-08-20,,2.5/kg,
+KH10797,14-08-2026,Agent patti,A1,Bangalore buyer (CA store),,,Red Gold,ES,480,Kg,61.06,29309,Azadpur,16-08-2026,labour 25/box,,5%
+KH10742,19-08-2026,Patti,C1,Adani CA store,,,Royal Gala,M,3600,Kg,1826.36,2739540,Shimla (Bhattakufar),24-08-2026,commission 6%,2.5/kg,6%

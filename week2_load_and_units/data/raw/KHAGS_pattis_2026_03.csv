@@ -1,0 +1,11 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10025,2026-03-07,Patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Galla,M,3600,Kg,2884.4,432660,Shimla (Bhattakufar),14-03-2026,commission 6%,,
+KH10025,2026-03-07,Patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Galla,M,3600,Kg,2884.4,432660,Shimla (Bhattakufar),14-03-2026,commission 6%,,
+KH10027,16/03/26,Sale,B1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Pitto,20,Boxes,1485.97,29719,CA store,23-Mar-26,labour 25/box,,
+KH10024,02-03-2026,Patti,C1,Bangalore buyer (CA store),,,Royal,XL,80,Boxes,2719.51,217561,Azadpur,4-Mar-26,commission 6%,,6%
+KH10025,2026-03-07,Patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Galla,M,3600,Kg,2884.4,432660,Shimla (Bhattakufar),14-03-2026,commission 6%,,
+KH10024,02-03-2026,Patti,C1,Bangalore buyer (CA store),,,Royal,XL,80,Boxes,2719.51,217561,Azadpur,4-Mar-26,commission 6%,,6%
+KH10027,16/03/26,Sale,B1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Pitto,20,Boxes,1485.97,29719,CA store,23-Mar-26,labour 25/box,,
+KH10026,14-03-2026,Patti,B1,Kapoor Fruit Company,,,Royal Gala,Large,240,Kg,131.59,31581,Azadpur,19-03-2026,,110/box,6%
+KH10025,2026-03-07,Patti,C1,Azadpur - Kapoor Fruit Co (agent),,,Galla,M,3600,Kg,2884.4,432660,Shimla (Bhattakufar),14-03-2026,commission 6%,,
+KH10024,02-03-2026,Patti,C1,TEST,,,Royal,XL,1,Boxes,2719.51,217561,Azadpur,4-Mar-26,commission 6%,,6%
