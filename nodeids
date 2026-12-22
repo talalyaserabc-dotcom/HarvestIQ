@@ -1,0 +1,5 @@
+[
+  "tests/test_project.py::test_all_raw_files_are_not_empty",
+  "tests/test_project.py::test_csv_files_have_headers",
+  "tests/test_project.py::test_raw_folder_contains_12_files"
+]
