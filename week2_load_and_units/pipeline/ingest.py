@@ -18,6 +18,7 @@ import duckdb
 import pandas as pd
 
 from pipeline.privacy import strip_personal
+from pipeline.validate import validate_headers, validate_rows
 
 TEST_NAMES = {"test", "demo", "test entry"}
 RECEIPT_TYPES = {"collection", "purchase"}
@@ -74,11 +75,13 @@ def run(zip_path, raw_dir="data/raw", out_dir="data/clean", log_dir="logs"):
     frames = []
     for name, info in files.items():
         df = pd.read_csv(info["path"], dtype=str, encoding="utf-8-sig", keep_default_na=False)
+        validate_headers(df, name)
         df.insert(0, "_source_file", name)
         df.insert(1, "_source_row", range(1, len(df) + 1))
         frames.append(df)
     all_rows = pd.concat(frames, ignore_index=True)
     all_rows["_reason"] = classify(all_rows)
+    validate_rows(all_rows, log_dir)
 
     # 4. drop personal data, add row_id and status, write Parquet
     clean, privacy_report = strip_personal(all_rows.drop(columns=["_reason"]))
