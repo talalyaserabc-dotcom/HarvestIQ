@@ -1,0 +1,9 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10032,05-05-2026,Patti,A1,Bhattakufar - Negi & Sons,,,GS,Extra Large,1920,Kg,98.54,189202,CA store,2026-05-20,commission 6%,120,6
+KH10035,29-05-2026,Sale,P1,Azadpur - Kapoor Fruit Co (agent),,,Red Gold,Small,80,Boxes,1854.51,148361,Azadpur,31-05-2026,hail marks,,6
+KH10032,05-05-2026,Patti,A1,Bhattakufar - Negi & Sons,,,GS,Extra Large,1920,Kg,98.54,189202,CA store,2026-05-20,commission 6%,120,6
+KH10032,05-05-2026,Patti,A1,test entry,,,GS,Extra Large,1,Kg,98.54,189202,CA store,2026-05-20,commission 6%,120,6
+KH10032,05-05-2026,Patti,A1,Bhattakufar - Negi & Sons,,,GS,Extra Large,1920,Kg,98.54,189202,CA store,2026-05-20,commission 6%,120,6
+KH10034,2026-05-30,Agent patti,A1,Parala mandi - Thakur Traders,,,Royal Gala,Large,240,Kg,2659.69,26597,CA store,11-06-2026,freight 120/box,,5%
+KH10033,2026-05-22,Agent patti,K1,Azadpur - Kapoor Fruit Co (agent),,,Galla,Medium,1920,Kg,2890.62,231249,Delhi Azadpur,2026-05-29,,,
+KH10032,05-05-2026,Patti,A1,TEST,,,GS,Extra Large,1,Kg,98.54,189202,CA store,2026-05-20,commission 6%,120,6

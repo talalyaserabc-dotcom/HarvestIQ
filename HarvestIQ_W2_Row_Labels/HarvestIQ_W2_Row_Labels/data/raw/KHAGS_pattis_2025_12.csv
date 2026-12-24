@@ -1,0 +1,18 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10006,28-12-2025,Patti,B1,Chandigarh agent,,,Granny Smith,L,480,Kg,106.27,51009,CA store,30-Dec-25,hail marks,110/box,6%
+KH10006,28-12-2025,Patti,B1,test entry,,,Granny Smith,L,1,Kg,106.27,51009,CA store,30-Dec-25,hail marks,110/box,6%
+KH10003,16-12-2025,Patti,K1,Bangalore buyer (CA store),,,Granny,Small,3600,Kg,72.58,261292,Delhi Azadpur,21/12/25,labour 25/box,2.5/kg,6
+KH10010,21/12/25,Patti,P1,Parala mandi - Thakur Traders,,,RD,Extra Small,96,Crates,46.65,89559,Chandigarh,05-01-2026,commission 6%,110/box,
+KH10002,30/12/25,Sale,C1,Chandigarh agent,,,RD,Small,240,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10002,30/12/25,Sale,C1,Chandigarh agent,,,RD,Small,240,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10002,30/12/25,Sale,C1,Demo,,,RD,Small,1,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10004,27-Dec-25,Agent patti,P1,Adani CA store,,,Royal,Extra Small,50,Boxes,1095.54,5478,Bhattakufar,30/12/25,,2.5/kg,
+KH10009,2025-12-13,Patti,CA,Bangalore buyer (CA store),,,Galla,Medium,10,Boxes,105.03,25208,CA store,20-12-2025,labour 25/box,120,5%
+KH10002,30/12/25,Sale,C1,Chandigarh agent,,,RD,Small,240,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10005,20-Dec-25,Patti,K1,Chandigarh agent,,,Golden,XL,36,Crates,84.44,60797,CA store,10-01-2026,,120,6%
+KH10001,25/12/25,Sale,A1,Bangalore buyer (CA store),,,Granny,EL,96,Crates,91.4,175489,CA store,2026-01-01,,2.5/kg,6
+KH10002,30/12/25,Sale,C1,Chandigarh agent,,,RD,Small,240,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10008,04/12/25,Patti,B1,Adani CA store,,,Royal Gala,L,150,Boxes,2722.74,408410,Shimla (Bhattakufar),,scab,120,
+KH10011,2025-12-05,Patti,,Bhattakufar - Negi & Sons,,,Royal Gala,Large,1920,Kg,101.09,194097,Azadpur,26-12-2025,labour 25/box,120,5%
+KH10002,30/12/25,Sale,C1,Chandigarh agent,,,RD,Small,240,Kg,66.16,15877,CA store,2026-01-08,scab,120,
+KH10007,06/12/25,Sale,K1,Kapoor Fruit Company,,,Granny Smith,L,80,Boxes,103.29,198316,Chandigarh,18-Dec-25,,,6%

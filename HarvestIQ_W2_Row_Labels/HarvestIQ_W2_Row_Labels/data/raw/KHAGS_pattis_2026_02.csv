@@ -1,0 +1,13 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,FREIGHT,COMMISSION
+KH10022,21-02-2026,Agent patti,,TEST,,,RG,EL,1,Kg,2363.33,70900,CA store,02-03-2026,commission 6%,110/box,6%
+KH10023,2026-02-20,Agent patti,B1,Bangalore buyer (CA store),,,Granny,Pittu,480,Kg,57.14,27429,Azadpur,23-02-2026,freight 120/box,120,
+KH10023,2026-02-20,Agent patti,B1,Bangalore buyer (CA store),,,Granny,Pittu,480,Kg,57.14,27429,Azadpur,23-02-2026,freight 120/box,120,
+KH10021,12/02/26,Agent patti,B1,Kapoor Fruit Company,,,RG,Extra Large,240,Kg,101.88,244510,Delhi Azadpur,2026-02-12,freight 120/box,120,
+KH10019,25-Feb-26,Sale,A1,TEST,,,Galla,S,1,Boxes,95.82,229973,CA store,28/02/26,,110/box,6%
+KH10019,25-Feb-26,Sale,A1,Bangalore buyer (CA store),,,Galla,S,100,Boxes,95.82,229973,CA store,28/02/26,,110/box,6%
+KH10022,21-02-2026,Agent patti,,Bangalore buyer (CA store),,,RG,EL,720,Kg,2363.33,70900,CA store,02-03-2026,commission 6%,110/box,6%
+KH10023,2026-02-20,Agent patti,B1,Bangalore buyer (CA store),,,Granny,Pittu,480,Kg,57.14,27429,Azadpur,23-02-2026,freight 120/box,120,
+KH10022,21-02-2026,Agent patti,,Bangalore buyer (CA store),,,RG,EL,720,Kg,2363.33,70900,CA store,02-03-2026,commission 6%,110/box,6%
+KH10022,21-02-2026,Agent patti,,Bangalore buyer (CA store),,,RG,EL,720,Kg,2363.33,70900,CA store,02-03-2026,commission 6%,110/box,6%
+KH10020,11-02-2026,Patti,P1,Parala mandi - Thakur Traders,,,Golden,XL,1920,Kg,95.57,183504,CA store,16-02-2026,freight 120/box,,
+KH10023,2026-02-20,Agent patti,B1,Bangalore buyer (CA store),,,Granny,Pittu,480,Kg,57.14,27429,Azadpur,23-02-2026,freight 120/box,120,
