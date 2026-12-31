@@ -1,0 +1,241 @@
+sale_month,variety,size,market,patti_count,total_qty_kg,net_per_kg
+2025-12,Gala,L,Azadpur,1,1920.0,90.0
+2025-12,Granny Smith,S,Azadpur,1,3600.0,64.68
+2026-01,Gala,Pittu,Azadpur,1,1200.0,48.11
+2026-01,Gala,S,Azadpur,1,1200.0,74.61
+2026-01,Golden,L,Parala,1,3600.0,105.85
+2026-01,Granny Smith,ES,Azadpur,1,3600.0,41.34
+2026-01,Royal Delicious,XL,Parala,1,480.0,80.23
+2026-02,Granny Smith,Pittu,Azadpur,1,480.0,47.67
+2026-03,Gala,L,Azadpur,1,240.0,118.07
+2026-03,Royal Delicious,XL,Azadpur,1,1920.0,100.47
+2026-04,Gala,M,Parala,1,2400.0,118.91
+2026-04,Royal Delicious,M,Azadpur,1,2400.0,109.56
+2026-04,Royal Delicious,Pittu,Parala,1,1920.0,53.41
+2026-05,Gala,M,Azadpur,1,1920.0,107.17
+2026-05,Red Gold,S,Azadpur,1,1920.0,66.59
+2026-06,Gala,ES,Parala,1,1920.0,45.88
+2026-06,Gala,L,Azadpur,1,240.0,86.6
+2026-06,Gala,Pittu,Azadpur,1,480.0,43.43
+2026-06,Gala,S,Parala,1,2400.0,64.43
+2026-06,Gala,XL,Azadpur,2,2640.0,73.35
+2026-06,Golden,M,Azadpur,2,5520.0,87.94
+2026-06,Golden,XL,Azadpur,1,720.0,71.0
+2026-06,Granny Smith,S,Parala,2,1440.0,63.94
+2026-06,Red Gold,ES,Azadpur,1,2400.0,43.76
+2026-06,Red Gold,M,Azadpur,1,2400.0,94.33
+2026-06,Red Gold,XL,Azadpur,1,720.0,71.7
+2026-06,Red Gold,XL,Parala,1,720.0,69.97
+2026-06,Royal Delicious,L,Azadpur,1,2400.0,97.67
+2026-06,Royal Delicious,M,Azadpur,1,480.0,84.7
+2026-07,Gala,ES,Azadpur,4,4320.0,34.51
+2026-07,Gala,ES,Parala,1,240.0,57.0
+2026-07,Gala,L,Azadpur,6,12960.0,81.93
+2026-07,Gala,L,Parala,2,1680.0,78.74
+2026-07,Gala,M,Azadpur,4,8160.0,73.2
+2026-07,Gala,M,Parala,6,9120.0,80.09
+2026-07,Gala,Pittu,Azadpur,5,7680.0,35.9
+2026-07,Gala,Pittu,Parala,1,2400.0,36.89
+2026-07,Gala,S,Azadpur,2,480.0,51.79
+2026-07,Gala,S,Parala,2,2880.0,53.27
+2026-07,Gala,XL,Azadpur,9,17520.0,64.28
+2026-07,Gala,XL,Parala,4,2160.0,60.93
+2026-07,Golden,ES,Azadpur,2,960.0,35.69
+2026-07,Golden,ES,Parala,1,3600.0,39.78
+2026-07,Golden,L,Azadpur,4,6000.0,84.89
+2026-07,Golden,L,Parala,1,240.0,88.06
+2026-07,Golden,M,Azadpur,1,720.0,77.53
+2026-07,Golden,Pittu,Azadpur,2,3600.0,34.41
+2026-07,Golden,S,Azadpur,2,3120.0,53.91
+2026-07,Golden,XL,Azadpur,1,720.0,60.24
+2026-07,Granny Smith,ES,Azadpur,8,13680.0,48.67
+2026-07,Granny Smith,ES,Parala,2,480.0,44.85
+2026-07,Granny Smith,L,Azadpur,2,2400.0,82.6
+2026-07,Granny Smith,L,Parala,8,11280.0,83.32
+2026-07,Granny Smith,M,Azadpur,5,8160.0,73.26
+2026-07,Granny Smith,M,Parala,2,3600.0,75.8
+2026-07,Granny Smith,Pittu,Azadpur,4,5520.0,37.76
+2026-07,Granny Smith,S,Azadpur,5,6240.0,53.89
+2026-07,Granny Smith,S,Parala,1,240.0,52.49
+2026-07,Granny Smith,XL,Azadpur,1,240.0,67.35
+2026-07,Granny Smith,XL,Parala,4,4560.0,68.29
+2026-07,Red Gold,ES,Azadpur,2,3120.0,41.85
+2026-07,Red Gold,L,Azadpur,4,10320.0,79.88
+2026-07,Red Gold,L,Parala,2,2640.0,75.48
+2026-07,Red Gold,M,Azadpur,3,7200.0,76.42
+2026-07,Red Gold,M,Parala,2,2400.0,83.71
+2026-07,Red Gold,Pittu,Parala,1,720.0,37.1
+2026-07,Red Gold,S,Azadpur,4,7440.0,54.66
+2026-07,Red Gold,S,Parala,1,3600.0,50.11
+2026-07,Red Gold,XL,Azadpur,1,480.0,64.6
+2026-07,Royal Delicious,ES,Azadpur,1,480.0,38.09
+2026-07,Royal Delicious,ES,Parala,3,1680.0,37.94
+2026-07,Royal Delicious,L,Parala,3,4320.0,83.36
+2026-07,Royal Delicious,M,Azadpur,8,8400.0,72.64
+2026-07,Royal Delicious,M,Parala,2,960.0,74.18
+2026-07,Royal Delicious,Pittu,Azadpur,2,1200.0,35.11
+2026-07,Royal Delicious,S,Azadpur,3,5040.0,54.7
+2026-07,Royal Delicious,S,Parala,2,2640.0,62.01
+2026-07,Royal Delicious,XL,Azadpur,3,5040.0,63.84
+2026-07,Royal Delicious,XL,Parala,4,6000.0,70.1
+2026-08,Gala,ES,Azadpur,4,5280.0,49.42
+2026-08,Gala,ES,Parala,1,2400.0,54.9
+2026-08,Gala,L,Azadpur,4,6960.0,70.79
+2026-08,Gala,L,Parala,1,720.0,75.33
+2026-08,Gala,M,Azadpur,7,8400.0,70.3
+2026-08,Gala,M,Parala,4,10080.0,70.34
+2026-08,Gala,Pittu,Azadpur,3,3600.0,31.94
+2026-08,Gala,Pittu,Parala,4,1680.0,33.12
+2026-08,Gala,S,Parala,1,720.0,45.23
+2026-08,Gala,XL,Azadpur,4,6960.0,58.07
+2026-08,Gala,XL,Parala,1,2400.0,57.57
+2026-08,Golden,L,Azadpur,2,4800.0,75.57
+2026-08,Golden,M,Parala,1,3600.0,67.98
+2026-08,Golden,Pittu,Azadpur,2,4800.0,31.8
+2026-08,Golden,Pittu,Parala,1,2400.0,32.69
+2026-08,Golden,S,Azadpur,2,6000.0,48.35
+2026-08,Golden,XL,Azadpur,2,2640.0,53.62
+2026-08,Golden,XL,Parala,2,3600.0,58.86
+2026-08,Granny Smith,ES,Azadpur,2,4080.0,32.43
+2026-08,Granny Smith,L,Azadpur,9,18480.0,67.27
+2026-08,Granny Smith,L,Parala,4,10320.0,70.9
+2026-08,Granny Smith,M,Azadpur,5,5520.0,69.18
+2026-08,Granny Smith,M,Parala,4,5040.0,70.93
+2026-08,Granny Smith,Pittu,Azadpur,3,2880.0,30.75
+2026-08,Granny Smith,Pittu,Parala,2,2400.0,32.13
+2026-08,Granny Smith,S,Azadpur,5,6960.0,49.56
+2026-08,Granny Smith,S,Parala,2,1920.0,50.24
+2026-08,Granny Smith,XL,Azadpur,4,4320.0,58.68
+2026-08,Granny Smith,XL,Parala,2,4320.0,55.02
+2026-08,Red Gold,ES,Azadpur,2,2400.0,46.23
+2026-08,Red Gold,ES,Parala,1,2400.0,45.64
+2026-08,Red Gold,L,Azadpur,3,4560.0,71.2
+2026-08,Red Gold,M,Azadpur,6,5040.0,68.5
+2026-08,Red Gold,M,Parala,1,3600.0,73.63
+2026-08,Red Gold,Pittu,Azadpur,3,4800.0,29.87
+2026-08,Red Gold,Pittu,Parala,1,1920.0,33.7
+2026-08,Red Gold,S,Azadpur,5,7920.0,48.42
+2026-08,Red Gold,S,Parala,1,480.0,49.46
+2026-08,Red Gold,XL,Azadpur,3,4320.0,54.9
+2026-08,Red Gold,XL,Parala,3,4080.0,62.02
+2026-08,Royal Delicious,ES,Azadpur,2,3840.0,51.97
+2026-08,Royal Delicious,ES,Parala,3,4560.0,36.56
+2026-08,Royal Delicious,L,Azadpur,6,11760.0,69.48
+2026-08,Royal Delicious,L,Parala,3,3600.0,68.06
+2026-08,Royal Delicious,M,Azadpur,4,8160.0,67.73
+2026-08,Royal Delicious,M,Parala,2,960.0,68.78
+2026-08,Royal Delicious,Pittu,Azadpur,4,6240.0,30.46
+2026-08,Royal Delicious,Pittu,Parala,2,5520.0,29.57
+2026-08,Royal Delicious,S,Azadpur,3,2400.0,46.11
+2026-08,Royal Delicious,S,Parala,3,7440.0,50.99
+2026-08,Royal Delicious,XL,Azadpur,5,11040.0,55.47
+2026-08,Royal Delicious,XL,Parala,3,3360.0,57.72
+2026-09,Gala,ES,Azadpur,3,1920.0,40.05
+2026-09,Gala,ES,Parala,3,2160.0,34.05
+2026-09,Gala,L,Azadpur,7,12720.0,67.96
+2026-09,Gala,L,Parala,1,240.0,69.52
+2026-09,Gala,M,Azadpur,4,2400.0,61.94
+2026-09,Gala,M,Parala,1,480.0,62.62
+2026-09,Gala,Pittu,Azadpur,3,2400.0,29.13
+2026-09,Gala,Pittu,Parala,4,4800.0,29.29
+2026-09,Gala,S,Parala,1,720.0,46.76
+2026-09,Gala,XL,Azadpur,5,4080.0,55.27
+2026-09,Gala,XL,Parala,2,2640.0,61.88
+2026-09,Golden,ES,Azadpur,1,720.0,51.73
+2026-09,Golden,ES,Parala,1,1920.0,35.4
+2026-09,Golden,L,Parala,3,5040.0,67.24
+2026-09,Golden,M,Azadpur,2,4080.0,69.74
+2026-09,Golden,M,Parala,2,2160.0,64.19
+2026-09,Golden,Pittu,Azadpur,2,4320.0,28.19
+2026-09,Golden,S,Azadpur,1,2400.0,49.21
+2026-09,Golden,S,Parala,1,720.0,45.96
+2026-09,Granny Smith,ES,Azadpur,3,3360.0,30.67
+2026-09,Granny Smith,ES,Parala,3,2400.0,34.01
+2026-09,Granny Smith,L,Azadpur,5,5520.0,63.4
+2026-09,Granny Smith,L,Parala,3,1680.0,73.31
+2026-09,Granny Smith,M,Azadpur,5,8640.0,61.88
+2026-09,Granny Smith,M,Parala,5,6960.0,64.63
+2026-09,Granny Smith,Pittu,Azadpur,6,7920.0,30.82
+2026-09,Granny Smith,Pittu,Parala,1,480.0,34.04
+2026-09,Granny Smith,S,Azadpur,2,4320.0,45.76
+2026-09,Granny Smith,S,Parala,2,5520.0,45.74
+2026-09,Granny Smith,XL,Azadpur,4,4800.0,57.31
+2026-09,Granny Smith,XL,Parala,3,2880.0,54.18
+2026-09,Red Gold,ES,Azadpur,5,3600.0,44.31
+2026-09,Red Gold,ES,Parala,1,2400.0,43.58
+2026-09,Red Gold,L,Azadpur,4,13200.0,63.58
+2026-09,Red Gold,L,Parala,3,4320.0,73.73
+2026-09,Red Gold,M,Parala,3,4080.0,68.74
+2026-09,Red Gold,Pittu,Parala,1,1200.0,29.84
+2026-09,Red Gold,S,Azadpur,3,1440.0,44.15
+2026-09,Red Gold,S,Parala,1,2400.0,49.55
+2026-09,Red Gold,XL,Azadpur,1,3600.0,60.41
+2026-09,Royal Delicious,ES,Azadpur,5,7440.0,39.64
+2026-09,Royal Delicious,ES,Parala,1,3600.0,44.35
+2026-09,Royal Delicious,L,Azadpur,5,7920.0,66.34
+2026-09,Royal Delicious,L,Parala,4,6720.0,70.03
+2026-09,Royal Delicious,M,Azadpur,4,6960.0,65.93
+2026-09,Royal Delicious,M,Parala,6,14640.0,69.47
+2026-09,Royal Delicious,Pittu,Azadpur,2,5520.0,30.68
+2026-09,Royal Delicious,Pittu,Parala,2,2880.0,31.88
+2026-09,Royal Delicious,S,Azadpur,2,2160.0,45.18
+2026-09,Royal Delicious,S,Parala,2,1680.0,45.13
+2026-09,Royal Delicious,XL,Azadpur,6,7440.0,54.87
+2026-09,Royal Delicious,XL,Parala,3,1440.0,57.88
+2026-10,Gala,ES,Azadpur,3,7920.0,43.6
+2026-10,Gala,ES,Parala,1,1920.0,53.0
+2026-10,Gala,L,Azadpur,2,2880.0,65.71
+2026-10,Gala,L,Parala,1,240.0,74.4
+2026-10,Gala,M,Azadpur,1,240.0,60.59
+2026-10,Gala,Pittu,Azadpur,2,1440.0,30.97
+2026-10,Gala,S,Azadpur,2,1200.0,50.12
+2026-10,Gala,S,Parala,1,1920.0,50.07
+2026-10,Gala,XL,Azadpur,1,3600.0,63.85
+2026-10,Golden,L,Azadpur,1,720.0,74.0
+2026-10,Golden,M,Azadpur,1,480.0,66.38
+2026-10,Golden,Pittu,Parala,1,1200.0,37.39
+2026-10,Golden,S,Azadpur,1,720.0,51.86
+2026-10,Golden,S,Parala,1,2400.0,46.94
+2026-10,Granny Smith,ES,Azadpur,1,720.0,46.98
+2026-10,Granny Smith,L,Azadpur,2,5520.0,72.63
+2026-10,Granny Smith,L,Parala,3,8400.0,78.28
+2026-10,Granny Smith,M,Azadpur,2,4800.0,65.91
+2026-10,Granny Smith,M,Parala,1,3600.0,65.04
+2026-10,Granny Smith,Pittu,Azadpur,1,1920.0,36.49
+2026-10,Granny Smith,Pittu,Parala,1,1920.0,33.52
+2026-10,Granny Smith,S,Azadpur,2,5520.0,45.42
+2026-10,Granny Smith,XL,Azadpur,1,3600.0,62.55
+2026-10,Granny Smith,XL,Parala,1,2400.0,62.62
+2026-10,Red Gold,ES,Azadpur,2,4080.0,50.13
+2026-10,Red Gold,L,Parala,2,3120.0,75.24
+2026-10,Red Gold,M,Azadpur,2,2160.0,72.01
+2026-10,Red Gold,M,Parala,2,2160.0,67.94
+2026-10,Red Gold,S,Parala,2,2880.0,48.81
+2026-10,Red Gold,XL,Azadpur,2,2160.0,51.73
+2026-10,Red Gold,XL,Parala,2,480.0,58.05
+2026-10,Royal Delicious,ES,Azadpur,2,4080.0,29.99
+2026-10,Royal Delicious,L,Azadpur,2,3120.0,75.18
+2026-10,Royal Delicious,L,Parala,3,4800.0,67.96
+2026-10,Royal Delicious,M,Azadpur,3,3120.0,68.88
+2026-10,Royal Delicious,M,Parala,3,2400.0,70.69
+2026-10,Royal Delicious,Pittu,Azadpur,1,1200.0,32.18
+2026-10,Royal Delicious,Pittu,Parala,2,2160.0,31.33
+2026-10,Royal Delicious,S,Azadpur,2,3600.0,45.98
+2026-10,Royal Delicious,S,Parala,1,480.0,45.96
+2026-10,Royal Delicious,XL,Azadpur,3,6000.0,61.58
+2026-11,Gala,L,Azadpur,2,1920.0,82.22
+2026-11,Gala,M,Azadpur,1,240.0,71.56
+2026-11,Gala,XL,Azadpur,2,4080.0,64.39
+2026-11,Golden,M,Azadpur,1,2400.0,77.19
+2026-11,Granny Smith,ES,Azadpur,1,3600.0,38.57
+2026-11,Granny Smith,L,Azadpur,2,2640.0,75.79
+2026-11,Granny Smith,M,Azadpur,1,1920.0,74.73
+2026-11,Granny Smith,XL,Azadpur,1,1920.0,67.58
+2026-11,Red Gold,ES,Azadpur,1,3600.0,38.38
+2026-11,Red Gold,ES,Parala,1,240.0,49.45
+2026-11,Red Gold,M,Azadpur,1,480.0,83.06
+2026-11,Red Gold,Pittu,Azadpur,1,2400.0,35.79
+2026-11,Red Gold,Pittu,Parala,1,2400.0,34.99
+2026-11,Royal Delicious,M,Parala,1,1200.0,80.0
+2026-11,Royal Delicious,S,Azadpur,1,720.0,55.67
+2026-11,Royal Delicious,XL,Parala,2,4320.0,71.01

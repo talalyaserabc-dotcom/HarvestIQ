@@ -1,0 +1,149 @@
+week_start,market,variety,size,patti_count,total_qty_kg,net_per_kg,modal_per_kg,net_gap_vs_modal
+2025-12-15,CA store,Golden,XL,1,720.0,73.33,64.38,8.96
+2025-12-29,CA store,Royal Delicious,S,1,240.0,56.8,125.5,-68.7
+2026-02-09,CA store,Golden,XL,1,1920.0,84.75,62.75,22.0
+2026-03-02,Azadpur,Royal Delicious,XL,1,1920.0,100.47,115.0,-14.53
+2026-06-22,Azadpur,Royal Delicious,L,1,2400.0,97.67,125.0,-27.33
+2026-06-22,Azadpur,Royal Delicious,M,1,480.0,84.7,125.0,-40.3
+2026-06-22,CA store,Royal Delicious,M,1,3600.0,93.94,133.8,-39.86
+2026-06-29,Azadpur,Royal Delicious,M,1,480.0,82.59,155.0,-72.41
+2026-06-29,Azadpur,Royal Delicious,XL,1,1920.0,64.68,155.0,-90.32
+2026-06-29,Bhattakufar,Royal Delicious,ES,1,1200.0,39.53,75.0,-35.47
+2026-06-29,Bhattakufar,Royal Delicious,Pittu,1,720.0,35.64,80.0,-44.36
+2026-06-29,Bhattakufar,Royal Delicious,XL,1,1920.0,78.54,80.0,-1.46
+2026-06-29,CA store,Royal Delicious,Pittu,1,2400.0,31.57,138.65,-107.09
+2026-07-06,Azadpur,Royal Delicious,M,1,240.0,67.64,140.0,-72.36
+2026-07-06,Azadpur,Royal Delicious,Pittu,1,720.0,33.62,145.0,-111.38
+2026-07-06,Bhattakufar,Royal Delicious,ES,1,1200.0,34.21,130.0,-95.79
+2026-07-06,Bhattakufar,Royal Delicious,L,2,2160.0,84.97,103.33,-18.37
+2026-07-06,Bhattakufar,Royal Delicious,S,1,1200.0,56.63,100.0,-43.37
+2026-07-06,Bhattakufar,Royal Delicious,XL,1,3600.0,60.82,90.0,-29.18
+2026-07-06,CA store,Royal Delicious,XL,1,1920.0,64.79,138.65,-73.86
+2026-07-13,Azadpur,Royal Delicious,M,2,4800.0,70.55,135.0,-64.45
+2026-07-13,Azadpur,Royal Delicious,Pittu,1,480.0,37.35,135.0,-97.65
+2026-07-13,Azadpur,Royal Delicious,XL,1,1920.0,59.27,135.0,-75.73
+2026-07-13,Bhattakufar,Royal Delicious,ES,1,480.0,38.27,120.0,-81.73
+2026-07-13,Bhattakufar,Royal Delicious,M,1,2400.0,73.15,120.0,-46.85
+2026-07-13,Bhattakufar,Royal Delicious,Pittu,1,480.0,39.38,110.0,-70.62
+2026-07-13,Bhattakufar,Royal Delicious,S,1,720.0,61.07,110.0,-48.93
+2026-07-13,Bhattakufar,Royal Delicious,XL,1,720.0,74.33,120.0,-45.67
+2026-07-13,CA store,Royal Delicious,ES,1,480.0,50.82,138.65,-87.83
+2026-07-13,CA store,Royal Delicious,L,1,240.0,80.25,138.65,-58.4
+2026-07-13,Parala,Royal Delicious,ES,1,240.0,37.73,100.0,-62.27
+2026-07-20,Azadpur,Royal Delicious,ES,1,480.0,38.09,135.0,-96.91
+2026-07-20,Azadpur,Royal Delicious,M,2,1920.0,74.5,135.0,-60.5
+2026-07-20,Azadpur,Royal Delicious,XL,1,1200.0,69.84,135.0,-65.16
+2026-07-20,Bhattakufar,Royal Delicious,ES,3,2640.0,37.23,120.91,-83.68
+2026-07-20,Bhattakufar,Royal Delicious,L,1,720.0,83.43,130.0,-46.57
+2026-07-20,Bhattakufar,Royal Delicious,S,1,480.0,51.41,125.0,-73.59
+2026-07-20,Bhattakufar,Royal Delicious,XL,1,480.0,70.48,125.0,-54.52
+2026-07-20,CA store,Royal Delicious,Pittu,1,1200.0,32.2,138.65,-106.46
+2026-07-20,CA store,Royal Delicious,S,1,480.0,48.26,138.65,-90.4
+2026-07-20,Parala,Royal Delicious,L,1,1200.0,81.54,90.0,-8.46
+2026-07-20,Parala,Royal Delicious,M,1,480.0,73.03,87.5,-14.47
+2026-07-20,Parala,Royal Delicious,S,1,240.0,59.51,105.0,-45.49
+2026-07-20,Parala,Royal Delicious,XL,1,720.0,66.43,87.5,-21.07
+2026-07-27,Azadpur,Royal Delicious,S,1,720.0,54.72,135.0,-80.28
+2026-07-27,Bhattakufar,Royal Delicious,ES,1,2400.0,35.63,120.0,-84.37
+2026-07-27,Bhattakufar,Royal Delicious,L,2,1920.0,73.62,118.13,-44.51
+2026-07-27,Bhattakufar,Royal Delicious,M,1,1920.0,68.8,120.0,-51.2
+2026-07-27,CA store,Royal Delicious,XL,1,480.0,67.68,138.65,-70.98
+2026-07-27,Parala,Royal Delicious,ES,2,3600.0,31.43,95.83,-64.4
+2026-07-27,Parala,Royal Delicious,XL,1,2400.0,67.27,97.5,-30.23
+2026-08-03,Azadpur,Royal Delicious,Pittu,1,3600.0,29.09,135.0,-105.91
+2026-08-03,Azadpur,Royal Delicious,S,1,480.0,42.9,135.0,-92.1
+2026-08-03,Bhattakufar,Royal Delicious,L,2,1200.0,70.1,113.0,-42.9
+2026-08-03,Bhattakufar,Royal Delicious,M,1,1200.0,76.59,115.0,-38.41
+2026-08-03,Bhattakufar,Royal Delicious,Pittu,1,480.0,35.99,110.0,-74.01
+2026-08-03,CA store,Royal Delicious,ES,1,720.0,32.1,139.78,-107.69
+2026-08-03,CA store,Royal Delicious,S,1,720.0,51.05,139.78,-88.74
+2026-08-03,CA store,Royal Delicious,XL,1,1920.0,61.82,139.78,-77.97
+2026-08-03,Parala,Royal Delicious,S,1,3600.0,47.62,90.0,-42.38
+2026-08-10,Azadpur,Royal Delicious,L,3,6240.0,70.65,134.9,-64.26
+2026-08-10,Azadpur,Royal Delicious,Pittu,1,240.0,29.84,135.0,-105.16
+2026-08-10,Azadpur,Royal Delicious,XL,2,5520.0,55.57,133.37,-77.8
+2026-08-10,Bhattakufar,Royal Delicious,ES,1,720.0,47.94,110.0,-62.06
+2026-08-10,Bhattakufar,Royal Delicious,L,1,480.0,79.29,110.0,-30.71
+2026-08-10,Bhattakufar,Royal Delicious,M,1,3600.0,71.87,105.0,-33.13
+2026-08-10,CA store,Royal Delicious,ES,1,480.0,34.41,139.78,-105.37
+2026-08-10,CA store,Royal Delicious,XL,1,3600.0,53.1,139.78,-86.68
+2026-08-10,Parala,Royal Delicious,ES,1,240.0,52.48,77.5,-25.02
+2026-08-10,Parala,Royal Delicious,L,3,3600.0,68.06,81.5,-13.44
+2026-08-10,Parala,Royal Delicious,S,1,3600.0,54.22,92.5,-38.28
+2026-08-10,Parala,Royal Delicious,XL,1,240.0,62.37,77.5,-15.13
+2026-08-17,Azadpur,Royal Delicious,ES,1,240.0,50.85,145.0,-94.15
+2026-08-17,Azadpur,Royal Delicious,XL,1,720.0,57.09,145.0,-87.91
+2026-08-17,Bhattakufar,Royal Delicious,ES,2,960.0,49.21,100.0,-50.79
+2026-08-17,Bhattakufar,Royal Delicious,M,1,480.0,75.68,110.0,-34.32
+2026-08-17,Bhattakufar,Royal Delicious,Pittu,1,1920.0,32.04,110.0,-77.96
+2026-08-17,Bhattakufar,Royal Delicious,S,1,1920.0,50.65,105.0,-54.35
+2026-08-17,Bhattakufar,Royal Delicious,XL,1,720.0,57.39,110.0,-52.61
+2026-08-17,CA store,Royal Delicious,L,2,4320.0,67.56,139.78,-72.22
+2026-08-17,CA store,Royal Delicious,M,1,480.0,70.93,139.78,-68.85
+2026-08-17,CA store,Royal Delicious,Pittu,1,720.0,32.51,139.78,-107.27
+2026-08-17,Parala,Royal Delicious,M,1,480.0,73.22,77.5,-4.28
+2026-08-24,Azadpur,Royal Delicious,L,1,720.0,67.49,145.0,-77.51
+2026-08-24,Azadpur,Royal Delicious,M,1,3600.0,69.65,145.0,-75.35
+2026-08-24,Azadpur,Royal Delicious,Pittu,1,1920.0,32.45,145.0,-112.55
+2026-08-24,Bhattakufar,Royal Delicious,L,2,4320.0,71.6,107.22,-35.62
+2026-08-24,Bhattakufar,Royal Delicious,Pittu,1,240.0,32.58,110.0,-77.42
+2026-08-24,Parala,Royal Delicious,ES,1,1920.0,45.02,75.0,-29.98
+2026-08-24,Parala,Royal Delicious,Pittu,1,3600.0,30.21,87.5,-57.29
+2026-08-24,Parala,Royal Delicious,XL,1,2400.0,56.24,80.0,-23.76
+2026-08-31,Azadpur,Royal Delicious,ES,1,480.0,45.94,125.0,-79.06
+2026-08-31,Azadpur,Royal Delicious,M,1,3600.0,65.19,125.0,-59.81
+2026-08-31,Bhattakufar,Royal Delicious,L,1,1920.0,65.54,100.0,-34.46
+2026-08-31,Bhattakufar,Royal Delicious,Pittu,1,240.0,29.08,120.0,-90.92
+2026-08-31,Bhattakufar,Royal Delicious,S,1,2400.0,51.87,105.0,-53.13
+2026-08-31,Bhattakufar,Royal Delicious,XL,1,1920.0,58.24,120.0,-61.76
+2026-08-31,Parala,Royal Delicious,L,1,480.0,74.78,82.5,-7.72
+2026-09-07,Azadpur,Royal Delicious,M,3,3360.0,66.72,125.0,-58.28
+2026-09-07,Azadpur,Royal Delicious,Pittu,1,3600.0,31.78,125.0,-93.22
+2026-09-07,Azadpur,Royal Delicious,S,1,1920.0,44.91,125.0,-80.09
+2026-09-07,Azadpur,Royal Delicious,XL,2,2400.0,53.31,125.0,-71.69
+2026-09-07,CA store,Royal Delicious,ES,2,1440.0,31.82,125.0,-93.18
+2026-09-07,CA store,Royal Delicious,L,1,720.0,76.01,125.0,-48.99
+2026-09-07,CA store,Royal Delicious,S,1,1920.0,44.48,125.0,-80.52
+2026-09-07,CA store,Royal Delicious,XL,1,1920.0,62.9,125.0,-62.1
+2026-09-07,Parala,Royal Delicious,S,1,480.0,52.14,87.5,-35.36
+2026-09-14,Azadpur,Royal Delicious,ES,2,3840.0,37.01,125.0,-87.99
+2026-09-14,Azadpur,Royal Delicious,L,1,240.0,65.49,125.0,-59.51
+2026-09-14,Azadpur,Royal Delicious,XL,3,4560.0,55.2,125.0,-69.8
+2026-09-14,Bhattakufar,Royal Delicious,M,1,1200.0,71.99,110.0,-38.01
+2026-09-14,Bhattakufar,Royal Delicious,Pittu,1,3600.0,29.92,110.0,-80.08
+2026-09-14,Bhattakufar,Royal Delicious,XL,1,480.0,51.59,100.0,-48.41
+2026-09-14,CA store,Royal Delicious,L,1,3600.0,73.59,125.0,-51.41
+2026-09-14,Parala,Royal Delicious,ES,1,3600.0,44.35,77.5,-33.15
+2026-09-14,Parala,Royal Delicious,L,1,720.0,68.88,77.5,-8.62
+2026-09-21,Azadpur,Royal Delicious,ES,1,1920.0,43.29,125.0,-81.71
+2026-09-21,Azadpur,Royal Delicious,L,3,4080.0,67.08,125.0,-57.92
+2026-09-21,Azadpur,Royal Delicious,XL,1,480.0,59.45,125.0,-65.55
+2026-09-21,Bhattakufar,Royal Delicious,XL,1,1200.0,62.37,100.0,-37.63
+2026-09-21,CA store,Royal Delicious,ES,1,2400.0,31.8,125.0,-93.2
+2026-09-21,Parala,Royal Delicious,L,1,1920.0,65.72,70.0,-4.28
+2026-09-21,Parala,Royal Delicious,M,1,720.0,69.97,65.0,4.97
+2026-09-21,Parala,Royal Delicious,S,1,1200.0,42.32,70.0,-27.68
+2026-09-21,Parala,Royal Delicious,XL,1,720.0,55.26,75.0,-19.74
+2026-09-28,Azadpur,Royal Delicious,S,1,240.0,47.29,125.0,-77.71
+2026-09-28,Bhattakufar,Royal Delicious,ES,1,240.0,42.72,85.0,-42.28
+2026-09-28,Bhattakufar,Royal Delicious,L,2,1440.0,67.83,80.83,-13.01
+2026-09-28,Bhattakufar,Royal Delicious,Pittu,1,1200.0,32.61,90.0,-57.39
+2026-09-28,Bhattakufar,Royal Delicious,XL,1,2400.0,53.18,80.0,-26.82
+2026-09-28,CA store,Royal Delicious,S,1,2400.0,49.91,141.0,-91.09
+2026-09-28,CA store,Royal Delicious,XL,1,480.0,63.78,141.0,-77.22
+2026-09-28,Parala,Royal Delicious,L,2,6000.0,69.83,70.5,-0.67
+2026-09-28,Parala,Royal Delicious,M,1,1920.0,64.22,65.0,-0.78
+2026-09-28,Parala,Royal Delicious,Pittu,1,240.0,31.03,67.5,-36.47
+2026-10-05,Azadpur,Royal Delicious,ES,1,480.0,28.42,135.0,-106.58
+2026-10-05,CA store,Royal Delicious,L,1,240.0,67.94,141.0,-73.06
+2026-10-12,Azadpur,Royal Delicious,Pittu,1,1200.0,32.18,135.0,-102.82
+2026-10-12,Azadpur,Royal Delicious,S,1,2400.0,44.16,145.0,-100.84
+2026-10-12,Azadpur,Royal Delicious,XL,2,4800.0,62.36,137.5,-75.14
+2026-10-12,Bhattakufar,Royal Delicious,ES,1,3600.0,42.8,55.0,-12.2
+2026-10-12,Parala,Royal Delicious,M,1,1200.0,75.73,47.5,28.23
+2026-10-19,Azadpur,Royal Delicious,L,1,1920.0,75.76,145.0,-69.24
+2026-10-19,Azadpur,Royal Delicious,M,2,2880.0,68.98,145.0,-76.02
+2026-10-19,Azadpur,Royal Delicious,XL,1,1200.0,58.47,145.0,-86.53
+2026-10-19,CA store,Royal Delicious,S,1,1200.0,48.66,141.0,-92.34
+2026-10-26,Azadpur,Royal Delicious,M,1,240.0,67.72,155.0,-87.28
+2026-10-26,CA store,Royal Delicious,L,1,1920.0,71.04,141.0,-69.96

@@ -1,0 +1,1154 @@
+patti_id,sale_date,market,variety,size,reason
+KHAGS_pattis_2025_12:1,2025-12-28,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2025_12:12,2025-12-25,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2025_12:14,2025-12-04,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2025_12:15,2025-12-05,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2025_12:17,2025-12-06,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2025_12:3,2025-12-16,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2025_12:4,2025-12-21,Chandigarh,Royal Delicious,ES,no public market assigned (O2)
+KHAGS_pattis_2025_12:9,2025-12-13,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_01:1,2026-01-30,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_01:2,2026-01-02,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_01:3,2026-01-24,Bhattakufar,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_01:4,2026-01-23,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_01:5,2026-01-08,Azadpur,Gala,S,variety has no public price series
+KHAGS_pattis_2026_01:6,2026-01-24,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_01:9,2026-01-13,Parala,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_02:2,2026-02-20,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_02:6,2026-02-25,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_02:7,2026-02-21,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_03:1,2026-03-07,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_03:3,2026-03-16,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_03:8,2026-03-14,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_04:3,2026-04-26,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_04:4,2026-04-26,Parala,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_04:5,2026-04-28,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_04:7,2026-04-17,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_05:1,2026-05-05,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_05:2,2026-05-29,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_05:6,2026-05-30,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_05:7,2026-05-22,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_06:1,2026-06-07,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:12,2026-06-12,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_06:13,2026-06-16,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_06:14,2026-06-27,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:16,2026-06-23,Bhattakufar,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:17,2026-06-23,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:19,2026-06-13,CA store,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_06:2,2026-06-28,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_06:20,2026-06-10,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:21,2026-06-03,Bhattakufar,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_06:22,2026-06-23,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_06:24,2026-06-30,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_06:25,2026-06-23,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_06:26,2026-06-13,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_06:27,2026-06-20,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_06:28,2026-06-22,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_06:3,2026-06-02,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_06:30,2026-06-14,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_06:31,2026-06-13,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_06:32,2026-06-14,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_06:33,2026-06-03,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_06:35,2026-06-23,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_06:37,2026-06-16,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_06:38,2026-06-15,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_06:39,2026-06-07,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_06:40,2026-06-17,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_06:5,2026-06-11,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_06:6,2026-06-13,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_06:7,2026-06-24,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_06:8,2026-06-04,Azadpur,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:10,2026-07-15,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:100,2026-07-18,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:101,2026-07-27,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:102,2026-07-19,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:103,2026-07-04,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:105,2026-07-14,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:106,2026-07-05,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:107,2026-07-11,Parala,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:108,2026-07-17,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:11,2026-07-04,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_07:110,2026-07-11,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:111,2026-07-09,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:112,2026-07-26,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:113,2026-07-15,Parala,Royal Delicious,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:114,2026-07-09,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:115,2026-07-20,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:119,2026-07-09,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:12,2026-07-20,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:120,2026-07-22,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:122,2026-07-16,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:124,2026-07-13,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:125,2026-07-17,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:126,2026-07-11,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:128,2026-07-28,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:13,2026-07-06,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:130,2026-07-18,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:131,2026-07-21,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:132,2026-07-18,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:133,2026-07-14,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:137,2026-07-07,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:139,2026-07-30,CA store,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:14,2026-07-29,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:141,2026-07-11,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_07:142,2026-07-10,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:143,2026-07-16,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:144,2026-07-26,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:146,2026-07-02,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:147,2026-07-04,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_07:148,2026-07-16,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:149,2026-07-05,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:15,2026-07-06,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:150,2026-07-05,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:151,2026-07-20,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:153,2026-07-03,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:154,2026-07-03,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:155,2026-07-16,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:157,2026-07-01,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:158,2026-07-12,Bhattakufar,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:159,2026-07-07,Bhattakufar,Royal Delicious,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:160,2026-07-04,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:161,2026-07-13,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:162,2026-07-19,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:163,2026-07-13,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_07:165,2026-07-09,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:166,2026-07-15,Chandigarh,Golden,XL,no public market assigned (O2)
+KHAGS_pattis_2026_07:168,2026-07-05,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:17,2026-07-16,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:170,2026-07-17,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:171,2026-07-22,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:172,2026-07-23,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:173,2026-07-12,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:174,2026-07-31,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:175,2026-07-04,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:177,2026-07-20,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:178,2026-07-17,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:18,2026-07-11,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:180,2026-07-14,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:181,2026-07-17,Azadpur,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:182,2026-07-14,Chandigarh,Golden,L,no public market assigned (O2)
+KHAGS_pattis_2026_07:183,2026-07-17,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:184,2026-07-16,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:185,2026-07-07,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:186,2026-07-04,Parala,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:187,2026-07-25,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_07:188,2026-07-05,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:189,2026-07-28,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:19,2026-07-13,Azadpur,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:190,2026-07-10,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:191,2026-07-29,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:192,2026-07-31,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:193,2026-07-01,Azadpur,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:194,2026-07-12,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:195,2026-07-05,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:196,2026-07-10,Parala,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:198,2026-07-08,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:199,2026-07-23,Chandigarh,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:2,2026-07-03,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:20,2026-07-26,Bhattakufar,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:200,2026-07-18,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:201,2026-07-23,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:203,2026-07-02,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:204,2026-07-19,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:205,2026-07-14,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:208,2026-07-30,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:209,2026-07-12,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:21,2026-07-20,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:210,2026-07-21,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:211,2026-07-19,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:212,2026-07-14,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:213,2026-07-31,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:214,2026-07-15,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:215,2026-07-11,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:217,2026-07-31,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:219,2026-07-14,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:22,2026-07-31,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:220,2026-07-10,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:221,2026-07-17,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:222,2026-07-12,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:223,2026-07-30,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:224,2026-07-05,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:225,2026-07-10,Chandigarh,Golden,M,no public market assigned (O2)
+KHAGS_pattis_2026_07:226,2026-07-20,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_07:227,2026-07-21,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:229,2026-07-01,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:23,2026-07-21,Parala,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:231,2026-07-12,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:232,2026-07-26,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:233,2026-07-22,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:234,2026-07-02,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_07:236,2026-07-17,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:237,2026-07-30,Azadpur,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:238,2026-07-14,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:239,2026-07-07,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:24,2026-07-25,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:240,2026-07-29,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:241,2026-07-08,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:243,2026-07-02,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:244,2026-07-22,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:245,2026-07-06,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:249,2026-07-26,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:250,2026-07-16,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:251,2026-07-05,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:252,2026-07-19,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:254,2026-07-25,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:255,2026-07-16,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:256,2026-07-18,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:258,2026-07-02,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:259,2026-07-21,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_07:26,2026-07-20,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:260,2026-07-22,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:261,2026-07-25,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:262,2026-07-17,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:264,2026-07-19,Chandigarh,Royal Delicious,ES,no public market assigned (O2)
+KHAGS_pattis_2026_07:266,2026-07-20,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:267,2026-07-16,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:268,2026-07-23,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:27,2026-07-19,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:270,2026-07-09,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:271,2026-07-05,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:273,2026-07-07,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:274,2026-07-18,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:275,2026-07-16,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:278,2026-07-18,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:28,2026-07-23,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:280,2026-07-11,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:281,2026-07-01,Bhattakufar,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:282,2026-07-28,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:283,2026-07-01,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:284,2026-07-25,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:285,2026-07-13,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:286,2026-07-20,Chandigarh,Golden,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_07:288,2026-07-14,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:289,2026-07-21,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:29,2026-07-23,Parala,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:290,2026-07-04,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:291,2026-07-28,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:293,2026-07-19,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:294,2026-07-17,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:295,2026-07-21,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:296,2026-07-23,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:297,2026-07-29,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:299,2026-07-19,Chandigarh,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_07:3,2026-07-13,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:300,2026-07-16,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:301,2026-07-18,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:302,2026-07-04,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:303,2026-07-24,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:304,2026-07-05,Parala,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:306,2026-07-09,Bhattakufar,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_07:307,2026-07-30,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:308,2026-07-22,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:309,2026-07-18,Bhattakufar,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_07:31,2026-07-12,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:310,2026-07-13,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:311,2026-07-28,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:313,2026-07-28,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:315,2026-07-23,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:316,2026-07-10,CA store,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:317,2026-07-17,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_07:319,2026-07-20,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:321,2026-07-01,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:322,2026-07-05,Parala,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:323,2026-07-20,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:324,2026-07-11,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:327,2026-07-31,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:328,2026-07-24,CA store,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:329,2026-07-19,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:33,2026-07-31,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:330,2026-07-09,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:331,2026-07-05,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:332,2026-07-19,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:334,2026-07-17,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:335,2026-07-24,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:336,2026-07-02,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:339,2026-07-04,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:340,2026-07-11,Chandigarh,Golden,S,no public market assigned (O2)
+KHAGS_pattis_2026_07:341,2026-07-13,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:342,2026-07-14,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:343,2026-07-03,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:345,2026-07-20,Parala,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:346,2026-07-08,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:347,2026-07-29,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:349,2026-07-18,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:35,2026-07-08,Parala,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:350,2026-07-09,Chandigarh,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:351,2026-07-12,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:352,2026-07-15,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:353,2026-07-15,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:354,2026-07-12,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:355,2026-07-15,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:356,2026-07-05,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:357,2026-07-25,Bhattakufar,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:358,2026-07-01,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:359,2026-07-18,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:360,2026-07-11,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:361,2026-07-30,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:363,2026-07-29,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:364,2026-07-29,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:365,2026-07-03,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:366,2026-07-14,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:369,2026-07-02,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:37,2026-07-07,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:371,2026-07-02,Parala,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:372,2026-07-25,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:373,2026-07-02,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:374,2026-07-07,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_07:375,2026-07-15,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:376,2026-07-04,Parala,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:378,2026-07-07,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:379,2026-07-23,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:38,2026-07-11,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:380,2026-07-24,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:381,2026-07-31,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:383,2026-07-17,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:385,2026-07-13,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:386,2026-07-09,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:387,2026-07-08,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:39,2026-07-17,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:390,2026-07-14,CA store,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:391,2026-07-02,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:392,2026-07-04,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:4,2026-07-19,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:40,2026-07-01,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:41,2026-07-16,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:42,2026-07-16,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:43,2026-07-05,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:44,2026-07-24,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_07:45,2026-07-09,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:46,2026-07-10,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_07:47,2026-07-30,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:5,2026-07-22,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:50,2026-07-04,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_07:51,2026-07-15,Chandigarh,Royal Delicious,ES,no public market assigned (O2)
+KHAGS_pattis_2026_07:52,2026-07-21,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:54,2026-07-17,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:55,2026-07-12,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:56,2026-07-22,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:57,2026-07-01,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_07:58,2026-07-02,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:59,2026-07-26,Chandigarh,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:6,2026-07-24,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:60,2026-07-09,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:61,2026-07-18,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:62,2026-07-09,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:64,2026-07-03,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:66,2026-07-06,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:67,2026-07-16,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:68,2026-07-05,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:70,2026-07-23,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:71,2026-07-06,Azadpur,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:72,2026-07-20,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_07:73,2026-07-24,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:74,2026-07-25,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:77,2026-07-09,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_07:78,2026-07-12,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:79,2026-07-26,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_07:8,2026-07-10,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_07:80,2026-07-20,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_07:81,2026-07-29,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_07:82,2026-07-21,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_07:83,2026-07-03,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_07:84,2026-07-20,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:86,2026-07-02,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:88,2026-07-09,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:89,2026-07-21,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:9,2026-07-14,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_07:90,2026-07-13,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:91,2026-07-12,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_07:92,2026-07-07,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_07:93,2026-07-14,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:94,2026-07-09,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:96,2026-07-12,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_07:97,2026-07-03,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_07:98,2026-07-28,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:1,2026-08-29,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:100,2026-08-27,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:102,2026-08-30,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:103,2026-08-16,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_08:104,2026-08-22,Parala,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:106,2026-08-18,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:107,2026-08-21,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_08:109,2026-08-31,Parala,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:11,2026-08-22,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:111,2026-08-29,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:112,2026-08-25,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:113,2026-08-14,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:115,2026-08-02,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:116,2026-08-20,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:117,2026-08-17,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:118,2026-08-30,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:119,2026-08-25,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:12,2026-08-01,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:120,2026-08-21,Parala,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:122,2026-08-22,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:123,2026-08-01,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:124,2026-08-26,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:126,2026-08-11,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:127,2026-08-30,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:129,2026-08-26,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:13,2026-08-11,Chandigarh,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:131,2026-08-22,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:133,2026-08-31,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:134,2026-08-15,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:136,2026-08-01,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:138,2026-08-14,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:139,2026-08-15,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:14,2026-08-21,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:140,2026-08-02,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:141,2026-08-02,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:142,2026-08-06,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:143,2026-08-10,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:145,2026-08-21,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:150,2026-08-27,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_08:151,2026-08-04,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:152,2026-08-05,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:153,2026-08-29,Parala,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:154,2026-08-26,CA store,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:155,2026-08-20,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:156,2026-08-29,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:157,2026-08-11,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:158,2026-08-14,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:159,2026-08-15,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:16,2026-08-19,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:161,2026-08-20,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:162,2026-08-07,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:163,2026-08-23,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:165,2026-08-09,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:166,2026-08-01,Azadpur,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:167,2026-08-24,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:168,2026-08-25,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_08:169,2026-08-21,Azadpur,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:17,2026-08-07,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:170,2026-08-16,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:171,2026-08-16,CA store,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:172,2026-08-14,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:173,2026-08-20,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:174,2026-08-21,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:176,2026-08-19,CA store,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:178,2026-08-31,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_08:179,2026-08-26,Bhattakufar,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:180,2026-08-11,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:181,2026-08-14,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:182,2026-08-27,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:183,2026-08-24,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:184,2026-08-27,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:185,2026-08-24,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_08:186,2026-08-09,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:187,2026-08-09,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:188,2026-08-14,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:189,2026-08-03,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:191,2026-08-10,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:192,2026-08-15,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:193,2026-08-04,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:194,2026-08-26,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:195,2026-08-06,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:197,2026-08-17,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:198,2026-08-13,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:199,2026-08-06,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:2,2026-08-05,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:20,2026-08-03,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:200,2026-08-23,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:201,2026-08-04,Chandigarh,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:202,2026-08-24,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:203,2026-08-03,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:204,2026-08-06,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:205,2026-08-18,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:207,2026-08-22,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:208,2026-08-01,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:209,2026-08-29,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:210,2026-08-25,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:211,2026-08-07,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:212,2026-08-10,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:214,2026-08-02,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:215,2026-08-25,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:216,2026-08-17,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:217,2026-08-30,Azadpur,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:218,2026-08-19,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:219,2026-08-02,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:22,2026-08-28,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:220,2026-08-21,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:223,2026-08-18,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:224,2026-08-09,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:225,2026-08-11,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:226,2026-08-30,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:227,2026-08-31,Chandigarh,Golden,ES,no public market assigned (O2)
+KHAGS_pattis_2026_08:228,2026-08-10,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_08:229,2026-08-27,Azadpur,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:230,2026-08-08,Azadpur,Royal Delicious,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:231,2026-08-06,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:232,2026-08-31,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:234,2026-08-03,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:235,2026-08-23,CA store,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:236,2026-08-23,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:237,2026-08-15,Parala,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:239,2026-08-20,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:240,2026-08-21,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:241,2026-08-03,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:242,2026-08-02,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:243,2026-08-25,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:244,2026-08-28,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:245,2026-08-26,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:246,2026-08-30,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:247,2026-08-15,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:248,2026-08-15,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:249,2026-08-07,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:25,2026-08-09,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:250,2026-08-22,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:251,2026-08-07,Chandigarh,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:253,2026-08-28,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:254,2026-08-11,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:255,2026-08-29,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:257,2026-08-07,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:258,2026-08-25,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:259,2026-08-19,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:26,2026-08-08,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:260,2026-08-08,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:261,2026-08-25,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:263,2026-08-13,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:264,2026-08-26,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:265,2026-08-31,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_08:266,2026-08-10,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:267,2026-08-22,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_08:268,2026-08-10,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:269,2026-08-31,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:27,2026-08-16,Azadpur,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:271,2026-08-27,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:272,2026-08-19,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:273,2026-08-18,Azadpur,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:275,2026-08-12,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_08:276,2026-08-28,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:28,2026-08-20,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:280,2026-08-26,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:282,2026-08-16,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:284,2026-08-12,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:285,2026-08-27,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:287,2026-08-01,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:288,2026-08-26,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:289,2026-08-28,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:29,2026-08-28,Parala,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:290,2026-08-06,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:293,2026-08-23,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:294,2026-08-24,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:296,2026-08-19,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:297,2026-08-26,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:299,2026-08-09,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_08:3,2026-08-13,CA store,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:300,2026-08-05,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:301,2026-08-09,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:303,2026-08-07,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_08:304,2026-08-31,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:308,2026-08-07,Chandigarh,Golden,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_08:31,2026-08-23,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:310,2026-08-14,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:311,2026-08-18,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:312,2026-08-11,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:313,2026-08-02,CA store,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:314,2026-08-17,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:315,2026-08-30,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:316,2026-08-23,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:317,2026-08-15,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:32,2026-08-26,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:320,2026-08-16,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:321,2026-08-20,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:322,2026-08-05,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:323,2026-08-28,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:324,2026-08-22,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:325,2026-08-13,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:326,2026-08-01,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:329,2026-08-14,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:331,2026-08-08,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:332,2026-08-19,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:333,2026-08-30,Azadpur,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:334,2026-08-20,Parala,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:336,2026-08-30,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:339,2026-08-24,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:34,2026-08-17,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:342,2026-08-19,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_08:344,2026-08-15,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:345,2026-08-06,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:348,2026-08-21,Bhattakufar,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:349,2026-08-16,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:35,2026-08-09,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:350,2026-08-04,Chandigarh,Golden,L,no public market assigned (O2)
+KHAGS_pattis_2026_08:351,2026-08-13,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:352,2026-08-21,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:353,2026-08-05,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:354,2026-08-27,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:358,2026-08-25,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:359,2026-08-18,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:36,2026-08-30,Azadpur,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:360,2026-08-21,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:361,2026-08-11,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_08:362,2026-08-25,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:363,2026-08-16,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:365,2026-08-20,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:366,2026-08-27,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:367,2026-08-30,Parala,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:368,2026-08-05,Chandigarh,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:369,2026-08-17,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:37,2026-08-17,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:370,2026-08-18,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:371,2026-08-20,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:372,2026-08-02,Azadpur,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:373,2026-08-07,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:374,2026-08-08,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:375,2026-08-19,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:376,2026-08-19,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:378,2026-08-18,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:379,2026-08-07,Azadpur,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:38,2026-08-21,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:380,2026-08-17,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:382,2026-08-05,CA store,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:383,2026-08-09,CA store,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:384,2026-08-14,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:385,2026-08-22,Bhattakufar,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:387,2026-08-21,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:389,2026-08-27,Parala,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:390,2026-08-15,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:391,2026-08-01,Bhattakufar,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:392,2026-08-08,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:394,2026-08-22,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:396,2026-08-17,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:397,2026-08-01,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:398,2026-08-02,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:399,2026-08-24,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:4,2026-08-14,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:40,2026-08-01,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:400,2026-08-25,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:401,2026-08-19,Parala,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:402,2026-08-13,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:404,2026-08-04,Parala,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:405,2026-08-03,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:406,2026-08-07,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_08:407,2026-08-26,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:408,2026-08-08,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:409,2026-08-09,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:41,2026-08-09,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:410,2026-08-01,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:411,2026-08-05,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_08:412,2026-08-14,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:42,2026-08-18,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:43,2026-08-07,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:45,2026-08-18,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:46,2026-08-04,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:47,2026-08-15,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:49,2026-08-05,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:51,2026-08-10,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:52,2026-08-05,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:53,2026-08-24,Parala,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:54,2026-08-27,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:55,2026-08-06,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:57,2026-08-21,Chandigarh,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:59,2026-08-17,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:6,2026-08-10,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:60,2026-08-27,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:62,2026-08-13,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_08:64,2026-08-30,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:65,2026-08-07,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_08:66,2026-08-01,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:68,2026-08-23,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_08:69,2026-08-31,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:7,2026-08-31,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_08:71,2026-08-21,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:72,2026-08-03,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:73,2026-08-24,Bhattakufar,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:74,2026-08-03,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_08:75,2026-08-14,Chandigarh,Golden,XL,no public market assigned (O2)
+KHAGS_pattis_2026_08:76,2026-08-01,CA store,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:77,2026-08-28,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:78,2026-08-18,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_08:79,2026-08-28,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:8,2026-08-08,Azadpur,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_08:81,2026-08-17,CA store,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:82,2026-08-29,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_08:83,2026-08-02,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:86,2026-08-01,CA store,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_08:87,2026-08-13,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:88,2026-08-17,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:9,2026-08-09,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:90,2026-08-30,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_08:92,2026-08-07,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_08:93,2026-08-14,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_08:94,2026-08-16,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_08:95,2026-08-02,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_08:96,2026-08-14,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_08:98,2026-08-12,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:1,2026-09-19,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:10,2026-09-20,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:101,2026-09-14,Bhattakufar,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:102,2026-09-29,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:103,2026-09-02,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:104,2026-09-29,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:106,2026-09-19,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:108,2026-09-09,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_09:11,2026-09-05,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:110,2026-09-20,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_09:111,2026-09-27,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:112,2026-09-17,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:113,2026-09-10,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:114,2026-09-08,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_09:115,2026-09-19,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:116,2026-09-13,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:117,2026-09-10,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:12,2026-09-23,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:120,2026-09-26,Bhattakufar,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:121,2026-09-03,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:123,2026-09-17,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:127,2026-09-07,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_09:128,2026-09-05,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:13,2026-09-21,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:130,2026-09-25,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:131,2026-09-09,Bhattakufar,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:133,2026-09-02,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:136,2026-09-21,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:137,2026-09-12,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:138,2026-09-27,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:139,2026-09-07,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:14,2026-09-28,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:141,2026-09-08,Bhattakufar,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:143,2026-09-24,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:144,2026-09-10,Parala,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:145,2026-09-20,Parala,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:146,2026-09-15,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:147,2026-09-21,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:148,2026-09-06,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:149,2026-09-21,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:15,2026-09-11,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:150,2026-09-10,Chandigarh,Royal Delicious,Pittu,no public market assigned (O2)
+KHAGS_pattis_2026_09:151,2026-09-02,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:153,2026-09-17,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:154,2026-09-11,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:156,2026-09-28,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:157,2026-09-24,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:158,2026-09-30,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:159,2026-09-30,Azadpur,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:16,2026-09-11,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:160,2026-09-22,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:161,2026-09-17,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:163,2026-09-18,Chandigarh,Golden,M,no public market assigned (O2)
+KHAGS_pattis_2026_09:165,2026-09-22,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:166,2026-09-20,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:17,2026-09-25,Parala,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:170,2026-09-11,CA store,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:172,2026-09-28,Parala,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:173,2026-09-30,Bhattakufar,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:176,2026-09-01,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:177,2026-09-06,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:178,2026-09-13,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:180,2026-09-13,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_09:181,2026-09-09,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:182,2026-09-18,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:184,2026-09-05,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:185,2026-09-06,Azadpur,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:186,2026-09-22,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:187,2026-09-08,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:188,2026-09-10,Bhattakufar,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:189,2026-09-03,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:19,2026-09-06,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:193,2026-09-21,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:194,2026-09-09,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:195,2026-09-17,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:196,2026-09-21,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:197,2026-09-29,Parala,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:198,2026-09-02,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:20,2026-09-22,CA store,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:202,2026-09-12,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:204,2026-09-25,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:205,2026-09-30,Parala,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:207,2026-09-27,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:209,2026-09-04,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:21,2026-09-25,Chandigarh,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:210,2026-09-03,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:211,2026-09-10,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:212,2026-09-08,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:213,2026-09-09,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:217,2026-09-21,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:218,2026-09-28,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:219,2026-09-26,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:22,2026-09-09,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:220,2026-09-22,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:222,2026-09-22,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:223,2026-09-06,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:224,2026-09-06,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:225,2026-09-09,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:226,2026-09-19,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:227,2026-09-27,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:228,2026-09-24,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:23,2026-09-23,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:230,2026-09-12,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:231,2026-09-14,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:233,2026-09-05,Chandigarh,Golden,L,no public market assigned (O2)
+KHAGS_pattis_2026_09:234,2026-09-06,Azadpur,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:235,2026-09-10,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:236,2026-09-05,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:237,2026-09-07,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:239,2026-09-10,Parala,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:24,2026-09-30,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:241,2026-09-05,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:243,2026-09-20,Chandigarh,Golden,ES,no public market assigned (O2)
+KHAGS_pattis_2026_09:244,2026-09-08,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:245,2026-09-01,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:246,2026-09-03,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:247,2026-09-28,Chandigarh,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:248,2026-09-27,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:249,2026-09-27,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:25,2026-09-19,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:250,2026-09-28,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:251,2026-09-23,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:252,2026-09-04,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:253,2026-09-30,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:254,2026-09-23,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:255,2026-09-16,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:256,2026-09-22,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:257,2026-09-20,Parala,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:258,2026-09-21,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:259,2026-09-13,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:26,2026-09-05,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:260,2026-09-23,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:261,2026-09-16,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:262,2026-09-21,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:263,2026-09-25,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:264,2026-09-14,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:265,2026-09-12,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:266,2026-09-02,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:267,2026-09-17,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:268,2026-09-06,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_09:27,2026-09-26,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:270,2026-09-12,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:272,2026-09-16,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:274,2026-09-06,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:275,2026-09-29,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:276,2026-09-10,Bhattakufar,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:277,2026-09-06,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:278,2026-09-17,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:279,2026-09-16,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:28,2026-09-22,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:280,2026-09-25,Bhattakufar,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:282,2026-09-16,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_09:284,2026-09-26,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:285,2026-09-22,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:286,2026-09-14,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:287,2026-09-06,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:288,2026-09-26,Azadpur,Royal Delicious,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:289,2026-09-07,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:29,2026-09-11,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:290,2026-09-06,CA store,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:291,2026-09-23,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:292,2026-09-23,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:294,2026-09-22,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:295,2026-09-25,CA store,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:296,2026-09-14,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:297,2026-09-08,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:299,2026-09-22,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:30,2026-09-11,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:300,2026-09-24,Parala,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:301,2026-09-22,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:303,2026-09-10,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:304,2026-09-26,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:305,2026-09-08,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:306,2026-09-20,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:307,2026-09-23,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:308,2026-09-24,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:309,2026-09-22,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:31,2026-09-22,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:310,2026-09-14,Chandigarh,Golden,ES,no public market assigned (O2)
+KHAGS_pattis_2026_09:311,2026-09-30,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:312,2026-09-14,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:313,2026-09-06,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:315,2026-09-15,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:316,2026-09-20,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_09:317,2026-09-13,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:319,2026-09-16,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:32,2026-09-22,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:320,2026-09-21,Parala,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:321,2026-09-19,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:322,2026-09-25,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:323,2026-09-29,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:324,2026-09-14,Parala,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:325,2026-09-19,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:327,2026-09-27,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:328,2026-09-16,Parala,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:329,2026-09-22,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:33,2026-09-07,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:330,2026-09-26,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:331,2026-09-17,Parala,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:332,2026-09-13,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:333,2026-09-24,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:334,2026-09-21,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_09:338,2026-09-15,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:339,2026-09-15,Parala,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:34,2026-09-03,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_09:341,2026-09-12,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:342,2026-09-13,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:343,2026-09-27,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:345,2026-09-22,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:346,2026-09-08,CA store,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:347,2026-09-08,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:348,2026-09-10,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:349,2026-09-18,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:353,2026-09-12,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:354,2026-09-01,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:355,2026-09-21,Chandigarh,Golden,ES,no public market assigned (O2)
+KHAGS_pattis_2026_09:356,2026-09-11,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:357,2026-09-18,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:358,2026-09-14,Azadpur,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:359,2026-09-13,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:36,2026-09-27,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:361,2026-09-05,Bhattakufar,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:364,2026-09-11,Parala,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:366,2026-09-18,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:367,2026-09-06,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:368,2026-09-30,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:369,2026-09-30,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:37,2026-09-16,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_09:370,2026-09-18,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:371,2026-09-06,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:372,2026-09-08,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:373,2026-09-05,Azadpur,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:374,2026-09-29,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:375,2026-09-08,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:377,2026-09-15,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:378,2026-09-07,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:39,2026-09-08,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:4,2026-09-13,Parala,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:41,2026-09-20,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:42,2026-09-15,CA store,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:43,2026-09-30,Bhattakufar,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:44,2026-09-15,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:45,2026-09-09,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:46,2026-09-21,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:47,2026-09-25,Chandigarh,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:5,2026-09-08,Bhattakufar,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:50,2026-09-01,CA store,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:53,2026-09-05,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:54,2026-09-04,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:55,2026-09-29,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_09:56,2026-09-26,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:57,2026-09-22,Chandigarh,Golden,L,no public market assigned (O2)
+KHAGS_pattis_2026_09:58,2026-09-03,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:59,2026-09-16,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:6,2026-09-19,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:60,2026-09-21,Parala,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:61,2026-09-08,Azadpur,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_09:62,2026-09-16,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:64,2026-09-18,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:65,2026-09-23,Parala,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_09:66,2026-09-04,CA store,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:67,2026-09-19,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_09:68,2026-09-08,Chandigarh,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:70,2026-09-07,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_09:71,2026-09-05,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:73,2026-09-24,Bhattakufar,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:74,2026-09-26,Parala,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:75,2026-09-20,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:76,2026-09-17,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:77,2026-09-02,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_09:78,2026-09-09,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:79,2026-09-13,Chandigarh,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:8,2026-09-17,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_09:81,2026-09-10,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_09:82,2026-09-01,Chandigarh,Royal Delicious,XL,no public market assigned (O2)
+KHAGS_pattis_2026_09:83,2026-09-19,Chandigarh,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:84,2026-09-02,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_09:86,2026-09-19,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:87,2026-09-07,Parala,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:88,2026-09-26,Parala,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_09:89,2026-09-20,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_09:90,2026-09-25,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:92,2026-09-22,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_09:93,2026-09-20,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_09:94,2026-09-27,Bhattakufar,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:95,2026-09-07,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_09:96,2026-09-30,CA store,Gala,M,variety has no public price series
+KHAGS_pattis_2026_09:97,2026-09-20,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:98,2026-09-17,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_09:99,2026-09-28,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:1,2026-10-20,Parala,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:100,2026-10-06,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:101,2026-10-02,Azadpur,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:102,2026-10-26,Bhattakufar,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:103,2026-10-16,Chandigarh,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:104,2026-10-22,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:11,2026-10-18,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:110,2026-10-10,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:111,2026-10-25,Azadpur,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:112,2026-10-17,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:113,2026-10-26,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_10:115,2026-10-01,Azadpur,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:116,2026-10-28,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:117,2026-10-13,Parala,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:118,2026-10-25,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:119,2026-10-11,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_10:12,2026-10-04,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_10:120,2026-10-19,Parala,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:121,2026-10-14,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_10:123,2026-10-12,Chandigarh,Golden,S,no public market assigned (O2)
+KHAGS_pattis_2026_10:125,2026-10-09,Parala,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:126,2026-10-22,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:13,2026-10-20,Parala,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:131,2026-10-29,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:132,2026-10-24,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:134,2026-10-13,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_10:135,2026-10-29,Parala,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:136,2026-10-19,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:138,2026-10-27,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_10:139,2026-10-12,CA store,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:14,2026-10-14,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:140,2026-10-02,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:141,2026-10-10,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_10:142,2026-10-31,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:143,2026-10-19,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_10:144,2026-10-10,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_10:145,2026-10-01,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_10:147,2026-10-03,Chandigarh,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_10:149,2026-10-06,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_10:15,2026-10-06,CA store,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_10:150,2026-10-26,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:152,2026-10-02,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_10:153,2026-10-17,Azadpur,Golden,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:154,2026-10-02,Azadpur,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:155,2026-10-29,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_10:157,2026-10-06,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:158,2026-10-21,Parala,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:159,2026-10-05,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:16,2026-10-26,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:160,2026-10-13,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:161,2026-10-03,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:162,2026-10-12,Bhattakufar,Golden,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:163,2026-10-25,Chandigarh,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_10:164,2026-10-07,Chandigarh,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:166,2026-10-25,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:168,2026-10-25,Parala,Red Gold,L,variety has no public price series
+KHAGS_pattis_2026_10:17,2026-10-31,Azadpur,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:171,2026-10-31,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:172,2026-10-20,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_10:173,2026-10-22,Parala,Golden,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:177,2026-10-17,CA store,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:178,2026-10-09,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:179,2026-10-14,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:180,2026-10-12,Parala,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:181,2026-10-11,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_10:182,2026-10-02,Azadpur,Royal Delicious,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:183,2026-10-25,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:184,2026-10-17,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:185,2026-10-28,Bhattakufar,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:188,2026-10-28,Chandigarh,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:189,2026-10-25,Chandigarh,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_10:191,2026-10-16,CA store,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:192,2026-10-17,Chandigarh,Royal Delicious,S,no public market assigned (O2)
+KHAGS_pattis_2026_10:193,2026-10-22,Chandigarh,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:194,2026-10-30,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:195,2026-10-14,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:196,2026-10-23,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:197,2026-10-07,Bhattakufar,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:199,2026-10-13,Chandigarh,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:2,2026-10-02,Chandigarh,Royal Delicious,M,no public market assigned (O2)
+KHAGS_pattis_2026_10:201,2026-10-10,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_10:202,2026-10-21,Azadpur,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:203,2026-10-23,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:204,2026-10-25,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:205,2026-10-08,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:206,2026-10-12,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:21,2026-10-21,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:23,2026-10-24,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:24,2026-10-07,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:25,2026-10-21,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:27,2026-10-17,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:28,2026-10-13,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:29,2026-10-18,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:3,2026-10-09,Parala,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:30,2026-10-01,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:31,2026-10-16,Bhattakufar,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:32,2026-10-04,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:33,2026-10-07,Bhattakufar,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_10:34,2026-10-19,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_10:35,2026-10-26,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:36,2026-10-10,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:37,2026-10-25,Parala,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:38,2026-10-04,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:39,2026-10-25,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:40,2026-10-18,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:42,2026-10-25,Bhattakufar,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:44,2026-10-04,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:45,2026-10-03,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:46,2026-10-11,Bhattakufar,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:47,2026-10-23,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:48,2026-10-13,Bhattakufar,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:49,2026-10-03,Bhattakufar,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:5,2026-10-17,Chandigarh,Royal Delicious,L,no public market assigned (O2)
+KHAGS_pattis_2026_10:51,2026-10-31,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:52,2026-10-02,Bhattakufar,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_10:53,2026-10-28,Bhattakufar,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:54,2026-10-12,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:56,2026-10-03,Parala,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_10:6,2026-10-31,Azadpur,Granny Smith,S,variety has no public price series
+KHAGS_pattis_2026_10:60,2026-10-27,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:61,2026-10-08,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:63,2026-10-11,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:64,2026-10-02,Bhattakufar,Granny Smith,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:67,2026-10-27,Bhattakufar,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:68,2026-10-08,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_10:69,2026-10-13,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:7,2026-10-23,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:71,2026-10-31,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:72,2026-10-20,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:74,2026-10-04,Parala,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:75,2026-10-21,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:76,2026-10-31,Parala,Red Gold,S,variety has no public price series
+KHAGS_pattis_2026_10:77,2026-10-27,Parala,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:78,2026-10-29,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:8,2026-10-28,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:82,2026-10-25,CA store,Gala,L,variety has no public price series
+KHAGS_pattis_2026_10:83,2026-10-06,Parala,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_10:86,2026-10-24,Chandigarh,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_10:87,2026-10-29,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:9,2026-10-18,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_10:91,2026-10-20,Azadpur,Gala,ES,variety has no public price series
+KHAGS_pattis_2026_10:92,2026-10-15,Parala,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_10:94,2026-10-27,Chandigarh,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_10:95,2026-10-29,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_10:97,2026-10-11,CA store,Gala,S,variety has no public price series
+KHAGS_pattis_2026_10:98,2026-10-15,Azadpur,Gala,S,variety has no public price series
+KHAGS_pattis_2026_11:1,2026-11-29,Bhattakufar,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_11:10,2026-11-16,Azadpur,Royal Delicious,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:11,2026-11-09,Azadpur,Gala,M,variety has no public price series
+KHAGS_pattis_2026_11:12,2026-11-27,Azadpur,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_11:13,2026-11-20,Azadpur,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:14,2026-11-17,Azadpur,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_11:15,2026-11-25,CA store,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_11:16,2026-11-27,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_11:17,2026-11-26,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_11:18,2026-11-22,Azadpur,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_11:19,2026-11-15,Parala,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_11:2,2026-11-08,CA store,Red Gold,XL,variety has no public price series
+KHAGS_pattis_2026_11:20,2026-11-16,Chandigarh,Gala,S,variety has no public price series
+KHAGS_pattis_2026_11:21,2026-11-12,CA store,Gala,Pittu,variety has no public price series
+KHAGS_pattis_2026_11:22,2026-11-07,Azadpur,Red Gold,M,variety has no public price series
+KHAGS_pattis_2026_11:24,2026-11-02,Bhattakufar,Royal Delicious,L,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:26,2026-11-11,Azadpur,Granny Smith,ES,variety has no public price series
+KHAGS_pattis_2026_11:3,2026-11-30,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:30,2026-11-02,Bhattakufar,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:31,2026-11-14,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_11:33,2026-11-29,Bhattakufar,Royal Delicious,Pittu,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:36,2026-11-15,CA store,Golden,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:37,2026-11-21,CA store,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_11:38,2026-11-14,Bhattakufar,Golden,ES,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:39,2026-11-30,Azadpur,Gala,L,variety has no public price series
+KHAGS_pattis_2026_11:4,2026-11-29,CA store,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_11:42,2026-11-09,Bhattakufar,Granny Smith,M,variety has no public price series
+KHAGS_pattis_2026_11:43,2026-11-13,Parala,Royal Delicious,XL,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:44,2026-11-08,Bhattakufar,Granny Smith,L,variety has no public price series
+KHAGS_pattis_2026_11:45,2026-11-30,Chandigarh,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_11:46,2026-11-17,CA store,Granny Smith,XL,variety has no public price series
+KHAGS_pattis_2026_11:47,2026-11-20,Bhattakufar,Gala,L,variety has no public price series
+KHAGS_pattis_2026_11:49,2026-11-12,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_11:5,2026-11-08,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_11:50,2026-11-16,Azadpur,Red Gold,ES,variety has no public price series
+KHAGS_pattis_2026_11:51,2026-11-28,Parala,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_11:52,2026-11-17,Bhattakufar,Golden,S,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:53,2026-11-29,Bhattakufar,Gala,M,variety has no public price series
+KHAGS_pattis_2026_11:54,2026-11-22,Azadpur,Red Gold,Pittu,variety has no public price series
+KHAGS_pattis_2026_11:6,2026-11-27,Azadpur,Gala,XL,variety has no public price series
+KHAGS_pattis_2026_11:7,2026-11-02,Parala,Royal Delicious,M,"no public price for this market, variety and date"
+KHAGS_pattis_2026_11:8,2026-11-25,Chandigarh,Gala,L,variety has no public price series
